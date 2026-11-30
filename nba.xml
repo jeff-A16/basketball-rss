@@ -7,7 +7,7 @@
     <language>zh-CN</language>
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <ttl>120</ttl>
-    <lastBuildDate>Mon, 30 Nov 2026 08:49:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:54:03 GMT</lastBuildDate>
     <item>
       <title>据报道：斯图尔特因病缺席灰熊对骑士比赛</title>
       <link>https://www.rotowire.com/basketball/headlines/isaiah-stewart-injury-ruled-out-for-wednesday-539632</link>
@@ -105,6 +105,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：NBA仍争取2027年启动欧洲联赛，初期规模可能缩减</title>
+      <link>https://news.zhibo8.com/nba/2026-11-30/6b0d70f4aee73native.htm</link>
+      <description>&lt;p&gt;据Marc Stein和Jake Fischer报道，NBA仍希望于2027-28赛季与国际篮联启动欧洲联赛，即使初期无法达到规划中的16支球队。报道提到，备选方案包括引入新成立的球队，或改造现有篮球冠军联赛，具体赛事形式尚未确定。&lt;/p&gt;&lt;p&gt;来源：直播吧（转述Marc Stein、Jake Fischer报道）；BasketNews交叉核实；&lt;a href="https://news.zhibo8.com/nba/2026-11-30/6b0d70f4aee73native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-53c"&gt;原始报道链接&lt;/a&gt;；&lt;a href="https://basketnews.com/news-260445-nba-europe-plans-to-push-through-amid-possible-smaller-league-launch.html"&gt;BasketNews报道&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-11-30/6b0d70f4aee73native.htm</guid>
+      <pubDate>Mon, 30 Nov 2026 21:26:24 +0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>森林狼116比98胜国王，多苏穆34分6篮板6助攻</title>
@@ -1585,14 +1593,6 @@
       <pubDate>Fri, 27 Nov 2026 09:58:26 -0800</pubDate>
       <category>NBA</category>
       <description>&lt;p&gt;雄鹿将卡斯帕拉斯·雅库乔尼斯列为对活塞缺阵，NBA官方伤病报告给出的原因是左脚踝腱鞘炎。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/kasparas-jakucionis-injury-ruled-out-friday-541162"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_01_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>据报道：拉梅洛缺席投篮训练，出战灰熊仍存疑</title>
-      <link>https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-not-present-at-shootaround-541161</link>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-not-present-at-shootaround-541161</guid>
-      <pubDate>Fri, 27 Nov 2026 09:49:44 -0800</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;据The Athletic记者Jon Krawczynski报道，拉梅洛·鲍尔没有参加森林狼周五的投篮训练。他仍因左脚踝扭伤被列为对灰熊出战成疑，尚未确定能否登场。&lt;/p&gt;&lt;p&gt;来源：RotoWire（Jon Krawczynski报道）；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-not-present-at-shootaround-541161"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_01_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

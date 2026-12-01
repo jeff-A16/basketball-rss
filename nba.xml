@@ -7,7 +7,7 @@
     <language>zh-CN</language>
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <ttl>120</ttl>
-    <lastBuildDate>Tue, 01 Dec 2026 06:48:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:47:23 GMT</lastBuildDate>
     <item>
       <title>加福德状态升为可出战，获准迎战凯尔特人</title>
       <link>https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_30PM.pdf</link>
@@ -112,6 +112,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：米切尔·罗宾逊完成复出，体能仍在恢复</title>
+      <link>https://news.zhibo8.com/nba/2026-12-01/6b0e70c749390native.htm</link>
+      <description>&lt;p&gt;据直播吧转述，米切尔·罗宾逊在复出对独行侠后表示，感染新冠及隔离影响了自己的体能，目前仍在努力恢复。他在这场比赛替补得到5分、8个篮板和2次盖帽。&lt;/p&gt;&lt;p&gt;来源：直播吧（转述Bobby Krivitsky赛后采访）；ESPN比赛数据；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0e70c749390native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/BobbyKrivitsky/status/2127627267740201360"&gt;采访报道链接&lt;/a&gt;；&lt;a href="https://www.espn.com/nba/boxscore/_/gameId/401910065"&gt;ESPN比赛数据&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0e70c749390native.htm</guid>
+      <pubDate>Tue, 01 Dec 2026 15:07:14 +0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>鹈鹕113比105胜国王，锡安34分12篮板5助攻</title>
@@ -1583,14 +1591,6 @@
       <description>&lt;p&gt;公牛确认杰伦·史密斯可以参加美东时间11月28日对步行者的比赛。他此前因病缺席上一场对黄蜂的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/jalen-smith-news-returning-saturday-541381"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jalen-smith-news-returning-saturday-541381</guid>
       <pubDate>Sat, 28 Nov 2026 15:25:49 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>吉迪右踝酸痛，确定缺席对步行者比赛</title>
-      <link>https://www.rotowire.com/basketball/headlines/josh-giddey-injury-ruled-out-saturday-541379</link>
-      <description>&lt;p&gt;公牛将吉迪对美东时间11月28日步行者一战的状态从出战成疑下调为缺阵，原因为右脚踝酸痛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/josh-giddey-injury-ruled-out-saturday-541379"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/josh-giddey-injury-ruled-out-saturday-541379</guid>
-      <pubDate>Sat, 28 Nov 2026 15:21:22 -0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

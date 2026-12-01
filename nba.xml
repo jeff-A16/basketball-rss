@@ -7,7 +7,7 @@
     <language>zh-CN</language>
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <ttl>120</ttl>
-    <lastBuildDate>Tue, 01 Dec 2026 08:47:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:52:11 GMT</lastBuildDate>
     <item>
       <title>加福德状态升为可出战，获准迎战凯尔特人</title>
       <link>https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_30PM.pdf</link>
@@ -112,6 +112,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：范弗里特恢复背靠背出战尚无时间表</title>
+      <link>https://news.zhibo8.com/nba/2026-12-01/6b0e86e048badnative.htm</link>
+      <description>&lt;p&gt;据直播吧刊载的采访实录，范弗里特表示尚未确定何时恢复参加背靠背比赛，安排取决于自己的身体恢复情况。他说目前感觉良好，但身体还未达到自己期望的最佳状态。&lt;/p&gt;&lt;p&gt;来源：直播吧（范弗里特赛后采访实录）；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0e86e048badnative.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0e86e048badnative.htm</guid>
+      <pubDate>Tue, 01 Dec 2026 16:38:21 +0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>据报道：米切尔·罗宾逊完成复出，体能仍在恢复</title>
@@ -1583,14 +1591,6 @@
       <description>&lt;p&gt;步行者确认麦康纳可以参加美东时间11月28日对公牛的比赛。RotoWire称，他此前因腿筋伤情连续缺席三场。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/tj-mcconnell-news-available-to-play-saturday-541383"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/tj-mcconnell-news-available-to-play-saturday-541383</guid>
       <pubDate>Sat, 28 Nov 2026 15:55:39 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>杰伦·史密斯因病缺阵后获准出战步行者</title>
-      <link>https://www.rotowire.com/basketball/headlines/jalen-smith-news-returning-saturday-541381</link>
-      <description>&lt;p&gt;公牛确认杰伦·史密斯可以参加美东时间11月28日对步行者的比赛。他此前因病缺席上一场对黄蜂的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/jalen-smith-news-returning-saturday-541381"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jalen-smith-news-returning-saturday-541381</guid>
-      <pubDate>Sat, 28 Nov 2026 15:25:49 -0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

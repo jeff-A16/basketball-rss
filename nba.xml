@@ -4,10 +4,10 @@
     <title>NBA 最新资讯与动态</title>
     <link>https://github.com/jeff-A16/basketball-rss</link>
     <description>NBA 赛事、球员、球队、转会和伤病动态的中文摘要，每 2 小时检查更新；每条附来源与原文链接。</description>
-    <language>zh-CN</language>
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
+    <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Wed, 02 Dec 2026 18:53:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:48:21 GMT</lastBuildDate>
     <item>
       <title>鹈鹕伤病更新：琼斯、马瑟林缺席，米西大概率出战</title>
       <link>https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf</link>
@@ -119,6 +119,70 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>杰伦·格林因病，对国王出战成疑</title>
+      <link>https://www.rotowire.com/basketball/headlines/jalen-green-injury-questionable-wednesday-542101</link>
+      <description>&lt;p&gt;太阳将杰伦·格林列为美国当地12月2日对国王比赛出战成疑，原因为生病，最终出场状态仍待确认。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/jalen-green-injury-questionable-wednesday-542101"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jalen-green-injury-questionable-wednesday-542101</guid>
+      <pubDate>Wed, 02 Dec 2026 12:23:12 -0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>莱昂纳德·米勒右腿筋紧张，对骑士大概率出战</title>
+      <link>https://www.rotowire.com/basketball/headlines/leonard-miller-injury-probable-for-thursday-542100</link>
+      <description>&lt;p&gt;公牛将莱昂纳德·米勒列为美国当地12月3日对骑士比赛大概率出战，官方报告注明其右腿筋紧张及酸痛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/leonard-miller-injury-probable-for-thursday-542100"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/leonard-miller-injury-probable-for-thursday-542100</guid>
+      <pubDate>Wed, 02 Dec 2026 12:21:55 -0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>鲍威尔右腿筋拉伤，继续缺席对骑士比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/norman-powell-injury-not-ready-to-return-542099</link>
+      <description>&lt;p&gt;公牛确认诺曼·鲍威尔因右腿筋拉伤，缺席美国当地12月3日对骑士的比赛，目前尚无明确复出时间。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/norman-powell-injury-not-ready-to-return-542099"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/norman-powell-injury-not-ready-to-return-542099</guid>
+      <pubDate>Wed, 02 Dec 2026 12:19:28 -0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>杜伦训练中扭伤左脚踝，将于一周后复评</title>
+      <link>https://news.zhibo8.com/nba/2026-12-03/6b107b193a0b3native.htm</link>
+      <description>&lt;p&gt;活塞宣布，杜伦在随汽车城巡游队训练时扭伤左脚踝，将于一周后重新评估。他原本正在进行右腿筋拉伤的康复，具体复出日期尚未确定。&lt;/p&gt;&lt;p&gt;来源：活塞官方公告（直播吧转述）；ESPN交叉核实；&lt;a href="https://news.zhibo8.com/nba/2026-12-03/6b107b193a0b3native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/Pistons_PR/status/2128216702299066397"&gt;活塞官方原帖&lt;/a&gt;；&lt;a href="https://www.espn.com/nba/story/_/id/50666789/pistons-duren-sprains-ankle-rehabbing-hamstring"&gt;ESPN报道&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-03/6b107b193a0b3native.htm</guid>
+      <pubDate>Thu, 03 Dec 2026 04:12:47 +0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>塞布尔状态升级，可出战对鹈鹕比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/matisse-thybulle-news-available-wednesday-542096</link>
+      <description>&lt;p&gt;湖人已将塞布尔美国当地12月2日对鹈鹕一战的状态升级为可出战，此前他被列为出战成疑。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/matisse-thybulle-news-available-wednesday-542096"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/matisse-thybulle-news-available-wednesday-542096</guid>
+      <pubDate>Wed, 02 Dec 2026 11:04:38 -0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>克拉克森因右足底筋膜炎，缺席对雄鹿比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-ruled-out-for-wednesday-542094</link>
+      <description>&lt;p&gt;尼克斯确认克拉克森因右足底筋膜炎，缺席美国当地12月2日对雄鹿的比赛。这是他连续第二场缺阵。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-ruled-out-for-wednesday-542094"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-ruled-out-for-wednesday-542094</guid>
+      <pubDate>Wed, 02 Dec 2026 10:59:53 -0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>德拉蒙德因脑震荡，继续缺席对雄鹿比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/andre-drummond-injury-remains-sidelined-wednesday-542092</link>
+      <description>&lt;p&gt;尼克斯将德拉蒙德列为美国当地12月2日对雄鹿比赛缺席，官方报告所列原因为脑震荡。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/andre-drummond-injury-remains-sidelined-wednesday-542092"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/andre-drummond-injury-remains-sidelined-wednesday-542092</guid>
+      <pubDate>Wed, 02 Dec 2026 10:56:52 -0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>哈特左小腿紧张，对雄鹿出战成疑</title>
+      <link>https://www.rotowire.com/basketball/headlines/josh-hart-injury-iffy-to-face-milwaukee-542090</link>
+      <description>&lt;p&gt;尼克斯将约什·哈特列为美国当地12月2日对雄鹿比赛出战成疑，原因为左小腿紧张，最终能否出场尚待确认。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/josh-hart-injury-iffy-to-face-milwaukee-542090"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/josh-hart-injury-iffy-to-face-milwaukee-542090</guid>
+      <pubDate>Wed, 02 Dec 2026 10:55:42 -0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>哈利伯顿因左腿筋伤病管理，缺席对老鹰比赛</title>
@@ -1526,70 +1590,6 @@
       <description>&lt;p&gt;活塞确认杜伦因右腿筋拉伤，缺席美东时间11月30日对掘金的比赛。他近期已恢复随汽车城巡游队训练，仍将继续休战。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/jalen-duren-injury-remaining-sidelined-against-denver-541681"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_01_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jalen-duren-injury-remaining-sidelined-against-denver-541681</guid>
       <pubDate>Mon, 30 Nov 2026 10:25:27 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>坎宁安右膝肌腱病，缺席对掘金比赛</title>
-      <link>https://www.rotowire.com/basketball/headlines/cade-cunningham-injury-remains-sidelined-monday-541679</link>
-      <description>&lt;p&gt;活塞确认坎宁安因右膝肌腱病，缺席美东时间11月30日对掘金的比赛，这将是他连续第四场缺阵。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/cade-cunningham-injury-remains-sidelined-monday-541679"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_01_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/cade-cunningham-injury-remains-sidelined-monday-541679</guid>
-      <pubDate>Mon, 30 Nov 2026 10:20:38 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>文班亚马与字母哥当选第六周周最佳球员</title>
-      <link>https://www.nba.com/news/nba-players-week-wembanyama-antetokounmpo-week-6</link>
-      <description>&lt;p&gt;NBA公布第六周周最佳球员：文班亚马获西部荣誉，字母哥获东部荣誉。&lt;/p&gt;&lt;p&gt;来源：NBA官方公告；&lt;a href="https://www.nba.com/news/nba-players-week-wembanyama-antetokounmpo-week-6"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.nba.com/news/nba-players-week-wembanyama-antetokounmpo-week-6</guid>
-      <pubDate>Mon, 30 Nov 2026 18:10:53 +0000</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>骑士：莫布里获准全面训练，预计1至2周内复出</title>
-      <link>https://news.zhibo8.com/nba/2026-12-01/6b0dbb049dbf2native.htm</link>
-      <description>&lt;p&gt;骑士宣布，莫布里已获准恢复全部篮球训练，预计在未来1至2周内逐步回归比赛，尚未确认具体复出日期。汤姆林最近复查的影像显示背部伤势未明显改善，仍无明确回归时间表。&lt;/p&gt;&lt;p&gt;来源：骑士官方公告（直播吧转述）；RotoWire交叉核实；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0dbb049dbf2native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/cavs/status/2127463243966722219"&gt;骑士官方原帖&lt;/a&gt;；&lt;a href="https://www.rotowire.com/basketball/headlines/evan-mobley-injury-cleared-for-full-basketball-activities-541676"&gt;莫布里伤情报道&lt;/a&gt;；&lt;a href="https://www.rotowire.com/basketball/headlines/naeqwan-tomlin-injury-remains-out-indefinitely-541678"&gt;汤姆林伤情报道&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0dbb049dbf2native.htm</guid>
-      <pubDate>Tue, 01 Dec 2026 02:09:15 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>据报道：纳斯预计詹姆斯和恩比德可战灰熊</title>
-      <link>https://news.zhibo8.com/nba/2026-12-01/6b0db5a77afb1native.htm</link>
-      <description>&lt;p&gt;据76人随队记者报道，杰伦·布朗和迪恩·韦德未参加美东时间11月30日的球队训练。主帅纳斯预计詹姆斯和恩比德可以出战12月1日对灰熊的比赛，正式出场状态仍待赛前确认。&lt;/p&gt;&lt;p&gt;来源：直播吧（Kyle Neubeck报道及纳斯采访）；RotoWire交叉核实；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0db5a77afb1native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/KyleNeubeck/status/2127455741497786818"&gt;随队记者原帖&lt;/a&gt;；&lt;a href="https://www.rotowire.com/basketball/headlines/lebron-james-injury-practices-monday-expected-to-play-tuesday-541669"&gt;詹姆斯训练报道&lt;/a&gt;；&lt;a href="https://www.rotowire.com/basketball/headlines/joel-embiid-injury-practices-monday-likely-to-play-tuesday-541670"&gt;恩比德训练报道&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0db5a77afb1native.htm</guid>
-      <pubDate>Tue, 01 Dec 2026 01:47:17 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>据报道：独行侠从G联盟召回穆萨·西塞</title>
-      <link>https://www.rotowire.com/basketball/headlines/moussa-cisse-news-recalled-monday-541634</link>
-      <description>&lt;p&gt;据RotoWire报道，独行侠于美东时间11月30日从G联盟得克萨斯传奇队召回穆萨·西塞。球队当晚将对阵凯尔特人，加福德仍因右肩伤出战成疑。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告核实加福德状态；&lt;a href="https://www.rotowire.com/basketball/headlines/moussa-cisse-news-recalled-monday-541634"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_11_45AM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/moussa-cisse-news-recalled-monday-541634</guid>
-      <pubDate>Mon, 30 Nov 2026 08:09:59 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>活塞将杜伦、托卢·史密斯和拉尼尔下放G联盟</title>
-      <link>https://news.zhibo8.com/nba/2026-11-30/6b0d9d01ea5eanative.htm</link>
-      <description>&lt;p&gt;活塞宣布，将杜伦、托卢·史密斯和拉尼尔下放至G联盟汽车城巡游队。杜伦仍在恢复右腿筋拉伤，继续随发展联盟球队训练。&lt;/p&gt;&lt;p&gt;来源：活塞官方公告（直播吧转述）；RotoWire交叉核实杜伦训练安排；&lt;a href="https://news.zhibo8.com/nba/2026-11-30/6b0d9d01ea5eanative.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/Pistons_PR/status/2127430591381635174"&gt;活塞官方原帖&lt;/a&gt;；&lt;a href="https://www.rotowire.com/basketball/headlines/jalen-duren-injury-assigned-to-g-league-541623"&gt;杜伦训练安排报道&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-11-30/6b0d9d01ea5eanative.htm</guid>
-      <pubDate>Mon, 30 Nov 2026 23:59:52 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>据报道：NBA仍争取2027年启动欧洲联赛，初期规模可能缩减</title>
-      <link>https://news.zhibo8.com/nba/2026-11-30/6b0d70f4aee73native.htm</link>
-      <description>&lt;p&gt;据Marc Stein和Jake Fischer报道，NBA仍希望于2027-28赛季与国际篮联启动欧洲联赛，即使初期无法达到规划中的16支球队。报道提到，备选方案包括引入新成立的球队，或改造现有篮球冠军联赛，具体赛事形式尚未确定。&lt;/p&gt;&lt;p&gt;来源：直播吧（转述Marc Stein、Jake Fischer报道）；BasketNews交叉核实；&lt;a href="https://news.zhibo8.com/nba/2026-11-30/6b0d70f4aee73native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-53c"&gt;原始报道链接&lt;/a&gt;；&lt;a href="https://basketnews.com/news-260445-nba-europe-plans-to-push-through-amid-possible-smaller-league-launch.html"&gt;BasketNews报道&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-11-30/6b0d70f4aee73native.htm</guid>
-      <pubDate>Mon, 30 Nov 2026 21:26:24 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>森林狼116比98胜国王，多苏穆34分6篮板6助攻</title>
-      <link>https://news.zhibo8.com/nba/2026-11-30/match2144011date2026vnative.htm</link>
-      <description>&lt;p&gt;森林狼客场以116比98击败国王，送给对手三连败。多苏穆拿下34分6篮板6助攻，戈贝尔贡献15分11篮板。国王的阿卡夫得到31分，萨博尼斯拿下14分19篮板。&lt;/p&gt;&lt;p&gt;来源：直播吧；ESPN终场统计；&lt;a href="https://news.zhibo8.com/nba/2026-11-30/match2144011date2026vnative.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://www.espn.com/nba/boxscore/_/gameId/401910060"&gt;ESPN终场统计&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-11-30/match2144011date2026vnative.htm</guid>
-      <pubDate>Mon, 30 Nov 2026 12:25:36 +0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

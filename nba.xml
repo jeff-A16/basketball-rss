@@ -7,7 +7,7 @@
     <language>zh-CN</language>
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <ttl>120</ttl>
-    <lastBuildDate>Wed, 02 Dec 2026 08:51:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:45:51 GMT</lastBuildDate>
     <item>
       <title>加福德状态升为可出战，获准迎战凯尔特人</title>
       <link>https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_30PM.pdf</link>
@@ -655,6 +655,14 @@
       <description>&lt;p&gt;据直播吧援引The Athletic记者Sam Amick报道，国王对锡伯杜抱有兴趣；如果球队在赛季中途更换克里斯蒂，首席助教迈克·伍德森可能接任。报道没有确认换帅决定。&lt;/p&gt;&lt;p&gt;来源：直播吧（刊载The Athletic记者Sam Amick报道节选）；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0ee3bb8ed78native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0ee3bb8ed78native.htm</guid>
       <pubDate>Tue, 01 Dec 2026 23:18:45 +0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>NBA12月赛程：热火、太阳各15场</title>
+      <link>https://www.nba.com/news/december-2026-schedule-analysis</link>
+      <description>&lt;p&gt;NBA.com赛程分析指出，两队本月比赛场次并列联盟最多。&lt;/p&gt;&lt;p&gt;来源：NBA.com（John Schuhmann赛程分析）；&lt;a href="https://www.nba.com/news/december-2026-schedule-analysis"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.nba.com/news/december-2026-schedule-analysis</guid>
+      <pubDate>Tue, 01 Dec 2026 14:45:33 +0000</pubDate>
       <category>NBA</category>
     </item>
     <item>
@@ -1583,14 +1591,6 @@
       <description>&lt;p&gt;独行侠对美东时间11月30日凯尔特人一战的伤病报告已不再列出欧文。他此前因左膝伤病管理缺席对太阳的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/kyrie-irving-news-available-for-monday-541554"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/kyrie-irving-news-available-for-monday-541554</guid>
       <pubDate>Sun, 29 Nov 2026 14:58:28 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>哈克斯移出对马刺比赛的伤病名单</title>
-      <link>https://www.rotowire.com/basketball/headlines/jaime-jaquez-news-returning-monday-541552</link>
-      <description>&lt;p&gt;雄鹿对美东时间11月30日马刺一战的伤病报告已不再列出小海梅·哈克斯。他此前因右脚踝伤势缺席对雷霆的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/jaime-jaquez-news-returning-monday-541552"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jaime-jaquez-news-returning-monday-541552</guid>
-      <pubDate>Sun, 29 Nov 2026 14:57:16 -0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

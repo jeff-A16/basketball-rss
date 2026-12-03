@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Thu, 03 Dec 2026 18:50:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:45:03 GMT</lastBuildDate>
     <item>
       <title>鹈鹕伤病更新：琼斯、马瑟林缺席，米西大概率出战</title>
       <link>https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf</link>
@@ -119,6 +119,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：蒙克曾拒绝替补出场，后被国王罚款</title>
+      <link>https://news.zhibo8.com/nba/2026-12-04/6b11ce0e708denative.htm</link>
+      <description>&lt;p&gt;据直播吧转述ESPN记者Shams Charania在《NBA Today》的报道，蒙克曾在国王对鹈鹕的比赛中拒绝替补出场，随后收到球队的小额罚款。具体罚款金额未披露。&lt;/p&gt;&lt;p&gt;来源：直播吧（ESPN记者Shams Charania节目报道）；&lt;a href="https://news.zhibo8.com/nba/2026-12-04/6b11ce0e708denative.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/UnderdogNBA/status/2128583291947331633"&gt;节目消息转述链接&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-04/6b11ce0e708denative.htm</guid>
+      <pubDate>Fri, 04 Dec 2026 04:23:07 +0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>伦纳德·米勒获准出战骑士</title>
@@ -1582,14 +1590,6 @@
       <description>&lt;p&gt;开拓者确认杨瀚森因左踝扭伤，缺席美东时间12月1日主场对森林狼的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/yang-hansen-injury-wont-play-tuesday-541788"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/yang-hansen-injury-wont-play-tuesday-541788</guid>
       <pubDate>Mon, 30 Nov 2026 16:21:59 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>利拉德右小腿酸痛，缺席对森林狼比赛</title>
-      <link>https://www.rotowire.com/basketball/headlines/damian-lillard-injury-missing-third-straight-game-tuesday-541787</link>
-      <description>&lt;p&gt;开拓者确认利拉德因右小腿紧张及酸痛，缺席美东时间12月1日对森林狼的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/damian-lillard-injury-missing-third-straight-game-tuesday-541787"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/damian-lillard-injury-missing-third-straight-game-tuesday-541787</guid>
-      <pubDate>Mon, 30 Nov 2026 16:21:32 -0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

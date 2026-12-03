@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/cba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Thu, 03 Dec 2026 06:51:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:46:57 GMT</lastBuildDate>
     <item>
       <title>中国篮协发布声明，回应国家队相关网络传言</title>
       <link>https://www.cbaleague.com/#/announcement/detail/ea6921f3dd</link>
@@ -48,6 +48,14 @@
       <link>https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30193762/content.html</link>
       <description>&lt;p&gt;据《中国体育报》报道，CBA俱乐部杯正酝酿优化赛制，后续可能调整小组赛比赛时段，以改善工作日下午场次上座率偏低的情况，让更多观众能在下班、放学后到场。报道未公布具体调整方案或实施日期。&lt;/p&gt;&lt;p&gt;来源：中国体育报（国家体育总局转载，记者黄江惟）；&lt;a href="https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30193762/content.html"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://news.zhibo8.com/nba/2026-11-26/6b07b7cfab215native.htm"&gt;直播吧转载&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30193762/content.html</guid>
+      <category>CBA</category>
+    </item>
+    <item>
+      <title>宁波官宣签约阿科尔·马温，出场仍待审核公示</title>
+      <link>https://news.zhibo8.com/nba/2026-12-03/6b1100dee5ac8native.htm</link>
+      <description>&lt;p&gt;宁波富邦宣布已与外援阿科尔·马温完成签约，待CBA公司审核、公示通过后，他将代表球队出战本赛季剩余比赛。马温司职中锋及大前锋，上赛季曾效力南京同曦。&lt;/p&gt;&lt;p&gt;来源：宁波富邦男篮官方公告（直播吧转述）；&lt;a href="https://news.zhibo8.com/nba/2026-12-03/6b1100dee5ac8native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-03/6b1100dee5ac8native.htm</guid>
+      <pubDate>Thu, 03 Dec 2026 15:44:59 +0800</pubDate>
       <category>CBA</category>
     </item>
     <item>
@@ -1593,14 +1601,6 @@
       <pubDate>Sun, 15 Nov 2026 10:07:00 GMT</pubDate>
       <category>CBA</category>
       <description>&lt;p&gt;训练师唐天天发布张兴亮训练视频，内容涉及挡拆视野、强弱侧站位，以及减速后的进攻机会选择。&lt;/p&gt;&lt;p&gt;来源：虎扑篮球资讯，援引训练师唐天天社媒。&lt;a href="https://m.hupu.com/bbs/643958866"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CBA更新注册名单：福建男篮取消达里尔·梅肯注册</title>
-      <link>https://news.zhibo8.com/nba/2026-11-15/6af97c61f209fnative.htm</link>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-11-15/6af97c61f209fnative.htm</guid>
-      <pubDate>Sun, 15 Nov 2026 09:36:46 GMT</pubDate>
-      <category>CBA</category>
-      <description>&lt;p&gt;CBA官网更新外援注册信息，福建男篮取消达里尔·梅肯的注册。梅肯第一阶段出战8场，场均贡献11.4分和5次助攻。&lt;/p&gt;&lt;p&gt;来源：直播吧，依据CBA官网外援注册信息。&lt;a href="https://news.zhibo8.com/nba/2026-11-15/6af97c61f209fnative.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

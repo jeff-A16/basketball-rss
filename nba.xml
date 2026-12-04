@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 12:54:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:52:32 GMT</lastBuildDate>
     <item>
       <title>鹈鹕伤病更新：琼斯、马瑟林缺席，米西大概率出战</title>
       <link>https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf</link>
@@ -119,6 +119,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：活塞若晋级NBA杯四强，半决赛将排在12月9日</title>
+      <link>https://www.espn.com/nba/story/_/id/50679407/detroit-pistons-jingle-ball-nba-cup</link>
+      <guid isPermaLink="true">https://www.espn.com/nba/story/_/id/50679407/detroit-pistons-jingle-ball-nba-cup</guid>
+      <pubDate>Fri, 04 Dec 2026 14:16:00 +0000</pubDate>
+      <category>NBA</category>
+      <description>&lt;p&gt;ESPN报道，若活塞在周六击败凯尔特人晋级NBA杯四强，其主场半决赛将安排在美国当地12月9日（周三）。小凯撒球馆周二已有演唱会档期；这一安排会让东部晋级杯赛决赛的球队比西部对手少休息一天。&lt;/p&gt;&lt;p&gt;来源：ESPN（Anthony Gharib）；&lt;a href="https://www.espn.com/nba/story/_/id/50679407/detroit-pistons-jingle-ball-nba-cup"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ESPN专访：马克西谈76人核心角色，强调赢球目标</title>
@@ -1582,14 +1590,6 @@
       <description>&lt;p&gt;据直播吧援引ClutchPoints记者Brett Siegel的消息，勇士与独行侠曾在赛季开始前交流，但近一个半月未重启相关交易谈判，独行侠也未对波尔津吉斯的合同表现出兴趣。这与Evan Sidery此前关于双方近期接触的报道存在分歧。&lt;/p&gt;&lt;p&gt;来源：直播吧（Brett Siegel报道）；&lt;a href="https://news.zhibo8.com/nba/2026-12-02/6b0ef56c0609dnative.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/BrettSiegelNBA/status/2127800196348219566"&gt;Siegel原始报道链接&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-02/6b0ef56c0609dnative.htm</guid>
       <pubDate>Wed, 02 Dec 2026 00:29:32 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>据报道：国王有意锡伯杜，若季中换帅伍德森或接任</title>
-      <link>https://news.zhibo8.com/nba/2026-12-01/6b0ee3bb8ed78native.htm</link>
-      <description>&lt;p&gt;据直播吧援引The Athletic记者Sam Amick报道，国王对锡伯杜抱有兴趣；如果球队在赛季中途更换克里斯蒂，首席助教迈克·伍德森可能接任。报道没有确认换帅决定。&lt;/p&gt;&lt;p&gt;来源：直播吧（刊载The Athletic记者Sam Amick报道节选）；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0ee3bb8ed78native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0ee3bb8ed78native.htm</guid>
-      <pubDate>Tue, 01 Dec 2026 23:18:45 +0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 02:50:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:45:32 GMT</lastBuildDate>
     <item>
       <title>鹈鹕伤病更新：琼斯、马瑟林缺席，米西大概率出战</title>
       <link>https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf</link>
@@ -119,6 +119,22 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>骑士116比104胜公牛，结束四连败</title>
+      <link>https://www.espn.com/nba/recap/_/gameId/401910087</link>
+      <description>&lt;p&gt;骑士以116比104击败公牛，结束四连败。米切尔和阿伦各得22分，阿伦另有12个篮板；哈登复出拿到19分9助攻，公牛的四连胜同时终结。&lt;/p&gt;&lt;p&gt;来源：美联社（ESPN刊载）；&lt;a href="https://www.espn.com/nba/recap/_/gameId/401910087"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.espn.com/nba/recap/_/gameId/401910087</guid>
+      <category>NBA</category>
+      <pubDate>Fri, 04 Dec 2026 03:54:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>热火125比121逆转奇才，字母哥29分13篮板</title>
+      <link>https://www.espn.com/nba/recap/_/gameId/401910086</link>
+      <description>&lt;p&gt;热火以125比121战胜奇才，完成最多16分落后的逆转。字母哥得到29分13篮板，阿德巴约贡献23分13篮板9助攻；奇才新秀迪班萨拿下25分14篮板。&lt;/p&gt;&lt;p&gt;来源：美联社（ESPN刊载）；&lt;a href="https://www.espn.com/nba/recap/_/gameId/401910086"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.espn.com/nba/recap/_/gameId/401910086</guid>
+      <category>NBA</category>
+      <pubDate>Fri, 04 Dec 2026 03:11:32 +0000</pubDate>
     </item>
     <item>
       <title>克莱超越雷·阿伦，升至NBA历史三分榜第三</title>
@@ -1574,22 +1590,6 @@
       <description>&lt;p&gt;据直播吧刊载的采访实录，范弗里特表示尚未确定何时恢复参加背靠背比赛，安排取决于自己的身体恢复情况。他说目前感觉良好，但身体还未达到自己期望的最佳状态。&lt;/p&gt;&lt;p&gt;来源：直播吧（范弗里特赛后采访实录）；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0e86e048badnative.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0e86e048badnative.htm</guid>
       <pubDate>Tue, 01 Dec 2026 16:38:21 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>据报道：米切尔·罗宾逊完成复出，体能仍在恢复</title>
-      <link>https://news.zhibo8.com/nba/2026-12-01/6b0e70c749390native.htm</link>
-      <description>&lt;p&gt;据直播吧转述，米切尔·罗宾逊在复出对独行侠后表示，感染新冠及隔离影响了自己的体能，目前仍在努力恢复。他在这场比赛替补得到5分、8个篮板和2次盖帽。&lt;/p&gt;&lt;p&gt;来源：直播吧（转述Bobby Krivitsky赛后采访）；ESPN比赛数据；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0e70c749390native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/BobbyKrivitsky/status/2127627267740201360"&gt;采访报道链接&lt;/a&gt;；&lt;a href="https://www.espn.com/nba/boxscore/_/gameId/401910065"&gt;ESPN比赛数据&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0e70c749390native.htm</guid>
-      <pubDate>Tue, 01 Dec 2026 15:07:14 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>鹈鹕113比105胜国王，锡安34分12篮板5助攻</title>
-      <link>https://www.espn.com/nba/recap/_/gameId/401910067</link>
-      <description>&lt;p&gt;鹈鹕客场113比105击败国王，送给对手四连败，锡安得到赛季新高34分、12个篮板和5次助攻。费尔斯贡献21分和6次助攻，国王新秀阿卡夫拿下32分和7次助攻。&lt;/p&gt;&lt;p&gt;来源：ESPN／美联社；直播吧；&lt;a href="https://www.espn.com/nba/recap/_/gameId/401910067"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/match2144022date2026vnative.htm"&gt;直播吧战报&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.espn.com/nba/recap/_/gameId/401910067</guid>
-      <pubDate>Tue, 01 Dec 2026 06:07:31 +0000</pubDate>
       <category>NBA</category>
     </item>
   </channel>

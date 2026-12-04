@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 00:44:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:50:15 GMT</lastBuildDate>
     <item>
       <title>鹈鹕伤病更新：琼斯、马瑟林缺席，米西大概率出战</title>
       <link>https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf</link>
@@ -119,6 +119,38 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>克莱超越雷·阿伦，升至NBA历史三分榜第三</title>
+      <link>https://www.nba.com/news/klay-thompson-passes-ray-allen-3-pointers-made</link>
+      <description>&lt;p&gt;热火对奇才比赛中，克莱·汤普森在第三节命中本场第二记三分，生涯常规赛三分命中数达到2974记，超越雷·阿伦的2973记。他升至历史第三，身前仅有库里和哈登。&lt;/p&gt;&lt;p&gt;来源：NBA.com（含美联社报道）；&lt;a href="https://www.nba.com/news/klay-thompson-passes-ray-allen-3-pointers-made"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.nba.com/news/klay-thompson-passes-ray-allen-3-pointers-made</guid>
+      <category>NBA</category>
+      <pubDate>Fri, 04 Dec 2026 02:37:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>哈登生涯助攻达到9000次，成为历史第11人</title>
+      <link>https://news.zhibo8.com/nba/2026-12-04/6b1224786a043native.htm</link>
+      <description>&lt;p&gt;骑士对公牛比赛中，哈登在第三节初送出本场第8次助攻，生涯常规赛助攻达到9000次。他成为NBA历史第11位达成这一里程碑的球员。&lt;/p&gt;&lt;p&gt;来源：直播吧；ESPN实时技术统计交叉核实；&lt;a href="https://news.zhibo8.com/nba/2026-12-04/6b1224786a043native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-04/6b1224786a043native.htm</guid>
+      <category>NBA</category>
+      <pubDate>Fri, 04 Dec 2026 10:27:05 +0800</pubDate>
+    </item>
+    <item>
+      <title>据报道：拉松右踝扭伤，退出对奇才比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-wont-return-thursday-542317</link>
+      <description>&lt;p&gt;据RotoWire转述《迈阿密先驱报》记者Anthony Chiang的消息，热火后卫佩莱·拉松在对奇才比赛第三节初扭伤右脚踝，本场不会再出战。&lt;/p&gt;&lt;p&gt;来源：RotoWire（转述Anthony Chiang）；&lt;a href="https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-wont-return-thursday-542317"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-wont-return-thursday-542317</guid>
+      <category>NBA</category>
+      <pubDate>Thu, 03 Dec 2026 18:15:46 -0800</pubDate>
+    </item>
+    <item>
+      <title>NBA撤销布鲁克斯对国王比赛的一次技术犯规</title>
+      <link>https://news.zhibo8.com/nba/2026-12-04/6b12118132311native.htm</link>
+      <description>&lt;p&gt;NBA官方宣布，经联盟办公室复核，太阳球员狄龙·布鲁克斯在对国王比赛第四节领到的技术犯规已被撤销。他本赛季累计技术犯规数相应回到7次。&lt;/p&gt;&lt;p&gt;来源：NBA官方（直播吧转述）；&lt;a href="https://news.zhibo8.com/nba/2026-12-04/6b12118132311native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/NBAOfficial/status/2128630457264971868"&gt;NBA官方消息链接&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-04/6b12118132311native.htm</guid>
+      <category>NBA</category>
+      <pubDate>Fri, 04 Dec 2026 09:09:32 +0800</pubDate>
     </item>
     <item>
       <title>哈登获准出战公牛</title>
@@ -1558,38 +1590,6 @@
       <description>&lt;p&gt;鹈鹕客场113比105击败国王，送给对手四连败，锡安得到赛季新高34分、12个篮板和5次助攻。费尔斯贡献21分和6次助攻，国王新秀阿卡夫拿下32分和7次助攻。&lt;/p&gt;&lt;p&gt;来源：ESPN／美联社；直播吧；&lt;a href="https://www.espn.com/nba/recap/_/gameId/401910067"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/match2144022date2026vnative.htm"&gt;直播吧战报&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.espn.com/nba/recap/_/gameId/401910067</guid>
       <pubDate>Tue, 01 Dec 2026 06:07:31 +0000</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>据报道：塞布尔自述补扣时扭到背部，赛后称感觉尚可</title>
-      <link>https://news.zhibo8.com/nba/2026-12-01/6b0e4646e6910native.htm</link>
-      <description>&lt;p&gt;据直播吧报道，塞布尔在湖人对火箭比赛后表示，自己在上半场一次补扣时扭到了背部，但赛后感觉还好。他本场得到14分、4个篮板和2次抢断。&lt;/p&gt;&lt;p&gt;来源：直播吧（转述Lakers Nation赛后采访）；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0e4646e6910native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/LakersNation/status/2127612214605730178"&gt;采访报道链接&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0e4646e6910native.htm</guid>
-      <pubDate>Tue, 01 Dec 2026 12:02:32 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>雄鹿132比125击败马刺，取得本赛季首次两连胜</title>
-      <link>https://www.espn.com/nba/recap/_/gameId/401910066</link>
-      <description>&lt;p&gt;雄鹿以132比125击败缺少文班亚马和哈珀的马刺，本赛季首次取得两连胜。罗林斯得到21分，韦尔贡献20分，雄鹿命中赛季新高20记三分。&lt;/p&gt;&lt;p&gt;来源：ESPN／美联社；&lt;a href="https://www.espn.com/nba/recap/_/gameId/401910066"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.espn.com/nba/recap/_/gameId/401910066</guid>
-      <pubDate>Tue, 01 Dec 2026 03:46:31 +0000</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>据报道：马刺计划让文班亚马和哈珀下场复出</title>
-      <link>https://news.zhibo8.com/nba/2026-12-01/6b0e415984045native.htm</link>
-      <description>&lt;p&gt;据直播吧刊载的赛后采访实录，米奇·约翰逊表示，球队计划让文班亚马和哈珀在下一场比赛回归。马刺下一场将于美东时间12月2日主场对阵猛龙，两人的最终出场状态仍需确认。&lt;/p&gt;&lt;p&gt;来源：直播吧（米奇·约翰逊赛后采访实录）；&lt;a href="https://news.zhibo8.com/nba/2026-12-01/6b0e415984045native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://www.espn.com/nba/recap/_/gameId/401910066"&gt;缺阵情况及下一场赛程&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-01/6b0e415984045native.htm</guid>
-      <pubDate>Tue, 01 Dec 2026 11:42:00 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>凯尔特人125比101胜独行侠，终结对手五连胜</title>
-      <link>https://www.espn.com/nba/recap/_/gameId/401910065</link>
-      <description>&lt;p&gt;凯尔特人客场125比101击败独行侠，终结对手五连胜。塔图姆贡献22分和10次助攻，谢尔曼得到赛季新高19分，波士顿五名首发全部得分上双。&lt;/p&gt;&lt;p&gt;来源：ESPN／美联社；&lt;a href="https://www.espn.com/nba/recap/_/gameId/401910065"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.espn.com/nba/recap/_/gameId/401910065</guid>
-      <pubDate>Tue, 01 Dec 2026 03:40:32 +0000</pubDate>
       <category>NBA</category>
     </item>
   </channel>

@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Sat, 05 Dec 2026 18:50:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:50:49 GMT</lastBuildDate>
     <item>
       <title>据报道：伦纳德获准对抗合练，有望12月回归</title>
       <link>https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals</link>
@@ -126,6 +126,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>莫斯利：计划让杰伦·格林12月7日完成鹈鹕首秀</title>
+      <link>https://www.nba.com/pelicans/videos/jamahl-mosley-interview-pelicans-practice-12-5-2026</link>
+      <description>&lt;p&gt;鹈鹕主帅贾马尔·莫斯利在12月5日训练后表示，球队计划让杰伦·格林于美国当地12月7日对勇士的比赛完成加盟首秀。格林已参加新球队的首次训练，莫斯利表示他仍需要时间熟悉战术。&lt;/p&gt;&lt;p&gt;来源：鹈鹕官网（莫斯利训练后采访及官方字幕）；&lt;a href="https://www.nba.com/pelicans/videos/jamahl-mosley-interview-pelicans-practice-12-5-2026"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.nba.com/pelicans/videos/jamahl-mosley-interview-pelicans-practice-12-5-2026</guid>
+      <pubDate>Sat, 05 Dec 2026 20:47:35 +0000</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>据报道：唐斯跟腱不适后参加尼克斯训练</title>
@@ -1581,14 +1589,6 @@
       <description>&lt;p&gt;骑士将哈登的状态由出战成疑下调为缺阵，他因生病无法参加美国当地12月1日对步行者的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；&lt;a href="https://www.rotowire.com/basketball/headlines/james-harden-injury-out-with-illness-541936"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/james-harden-injury-out-with-illness-541936</guid>
       <pubDate>Tue, 01 Dec 2026 15:12:55 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>文班亚马与哈珀可战猛龙，卡斯尔缺阵、尚帕尼存疑</title>
-      <link>https://news.zhibo8.com/nba/2026-12-02/6b0f530593765native.htm</link>
-      <description>&lt;p&gt;马刺公布美国当地12月2日对猛龙的伤病名单：文班亚马与哈珀均可出战，卡斯尔因右髋伤病管理缺阵。尚帕尼因左腿筋紧张出战成疑。&lt;/p&gt;&lt;p&gt;来源：直播吧；&lt;a href="https://news.zhibo8.com/nba/2026-12-02/6b0f530593765native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_07_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-02/6b0f530593765native.htm</guid>
-      <pubDate>Wed, 02 Dec 2026 07:10:14 +0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

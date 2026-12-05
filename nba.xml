@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Sat, 05 Dec 2026 08:49:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:46:39 GMT</lastBuildDate>
     <item>
       <title>据报道：伦纳德获准对抗合练，有望12月回归</title>
       <link>https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals</link>
@@ -126,6 +126,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：公牛从发展联盟召回新秀斯温</title>
+      <link>https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-542408</link>
+      <description>&lt;p&gt;据RotoWire报道，公牛于美国当地12月5日从风城公牛召回新秀Dailyn Swain（戴林·斯温）。他此前在对爱荷华狼队的比赛中得到23分11助攻，球队以137比84获胜。&lt;/p&gt;&lt;p&gt;来源：RotoWire；爱荷华狼队官方战报（比赛数据核实）；&lt;a href="https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-542408"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://iowa.gleague.nba.com/news/iowa-wolves-snakebitten-against-windy-city-bulls"&gt;爱荷华狼队官方战报&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-542408</guid>
+      <pubDate>Sat, 05 Dec 2026 07:44:23 -0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>ESPN分析：马刺首发净效率+30.7，福克斯谈角色调整</title>
@@ -1581,14 +1589,6 @@
       <description>&lt;p&gt;马瑟林因左足底筋膜炎，被列为美国当地12月2日对湖人比赛出战成疑，此前他刚结束较长时间的伤停。&lt;/p&gt;&lt;p&gt;来源：RotoWire；&lt;a href="https://www.rotowire.com/basketball/headlines/bennedict-mathurin-injury-iffy-for-wednesday-541926"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/bennedict-mathurin-injury-iffy-for-wednesday-541926</guid>
       <pubDate>Tue, 01 Dec 2026 14:36:30 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>特雷·墨菲大概率出战湖人，仍列双膝肌腱病</title>
-      <link>https://www.rotowire.com/basketball/headlines/trey-murphy-injury-probable-for-wednesday-541925</link>
-      <description>&lt;p&gt;特雷·墨菲因双膝髌腱病，被列为美国当地12月2日对湖人比赛大概率出战；他此前缺席了鹈鹕对国王的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；&lt;a href="https://www.rotowire.com/basketball/headlines/trey-murphy-injury-probable-for-wednesday-541925"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/trey-murphy-injury-probable-for-wednesday-541925</guid>
-      <pubDate>Tue, 01 Dec 2026 14:35:32 -0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

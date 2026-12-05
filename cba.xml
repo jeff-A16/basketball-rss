@@ -7,7 +7,14 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/cba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Sat, 05 Dec 2026 00:54:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:48:28 GMT</lastBuildDate>
+    <item>
+      <title>京城德比12月5日打响，首钢8胜0负迎战北控</title>
+      <link>https://www.cbaleague.com/#/news/detail/828c1e730a</link>
+      <description>&lt;p&gt;CBA官方数据前瞻显示，12月5日北控主场迎战北京首钢；首钢以8胜0负进入第9轮，北控战绩为6胜2负。两队此前32次交锋，首钢22胜10负。&lt;/p&gt;&lt;p&gt;来源：CBA官网（中篮联官方数据前瞻）；&lt;a href="https://www.cbaleague.com/#/news/detail/828c1e730a"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://portal-server.cbaleague.com/news/detail?id=828c1e730a"&gt;官方原文数据&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.cbaleague.com/#/news/detail/828c1e730a</guid>
+      <category>CBA</category>
+    </item>
     <item>
       <title>天津男篮12月5日客战浙江，迎第二阶段首战</title>
       <link>https://epaper.tianjinwe.com/tjrb/html/2026-12/05/content_143084_4079678.htm</link>
@@ -1586,14 +1593,6 @@
       <description>&lt;p&gt;俱乐部杯广州对吉林的大名单公布，加特林、布朗和陈国豪进入广州名单。吉林方面，威尔逊、珀赛尔和俞泽辰在列。&lt;/p&gt;&lt;p&gt;来源：虎扑（引自 CBA 官网）。&lt;a href="https://m.hupu.com/bbs/644031916"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://m.hupu.com/bbs/644031916</guid>
       <pubDate>Wed, 18 Nov 2026 14:33:00 +0800</pubDate>
-      <category>CBA</category>
-    </item>
-    <item>
-      <title>CBA杯首日安排八场比赛，广东迎战山东</title>
-      <link>https://www.qie.tv/news/detail/20260395766501</link>
-      <description>&lt;p&gt;第三届 CBA 俱乐部杯11月18日开赛，首日安排8场比赛，包括广东对山东、辽宁对宁波、江苏对北京。北控、新疆和天津分别迎战NBL球队江西、合肥狂风和上海玄鸟。&lt;/p&gt;&lt;p&gt;来源：企鹅体育（腾讯体育赛前报道）。&lt;a href="https://www.qie.tv/news/detail/20260395766501"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.qie.tv/news/detail/20260395766501</guid>
-      <pubDate>Wed, 18 Nov 2026 08:40:13 +0800</pubDate>
       <category>CBA</category>
     </item>
   </channel>

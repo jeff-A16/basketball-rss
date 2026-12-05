@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/cba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Sat, 05 Dec 2026 08:49:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:48:38 GMT</lastBuildDate>
     <item>
       <title>京城德比12月5日打响，首钢8胜0负迎战北控</title>
       <link>https://www.cbaleague.com/#/news/detail/828c1e730a</link>
@@ -97,6 +97,14 @@
       <link>https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30193762/content.html</link>
       <description>&lt;p&gt;据《中国体育报》报道，CBA俱乐部杯正酝酿优化赛制，后续可能调整小组赛比赛时段，以改善工作日下午场次上座率偏低的情况，让更多观众能在下班、放学后到场。报道未公布具体调整方案或实施日期。&lt;/p&gt;&lt;p&gt;来源：中国体育报（国家体育总局转载，记者黄江惟）；&lt;a href="https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30193762/content.html"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://news.zhibo8.com/nba/2026-11-26/6b07b7cfab215native.htm"&gt;直播吧转载&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30193762/content.html</guid>
+      <category>CBA</category>
+    </item>
+    <item>
+      <title>京城德比名单：赵睿在列，布朗、范子铭缺席</title>
+      <link>https://news.zhibo8.com/nba/2026-12-05/6b13e8dee041enative.htm</link>
+      <description>&lt;p&gt;CBA公布12月5日京城德比出场名单，赵睿、周琦和陈盈骏列入北京队名单，小巴里·布朗、范子铭缺席。北控方面，廖三宁、张帆、里勒、贾尔斯和库克等在列。&lt;/p&gt;&lt;p&gt;来源：CBA官方出场名单（直播吧刊载）；&lt;a href="https://news.zhibo8.com/nba/2026-12-05/6b13e8dee041enative.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://www.cbaleague.com/data/#/squadSheets?scheduleId=100111022&amp;amp;date=2026-12-05"&gt;CBA官方名单页面&lt;/a&gt;；&lt;a href="https://tu.duoduocdn.com/uploads/news/day_261205/202612051841142547.jpg"&gt;官方出场名单图&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-05/6b13e8dee041enative.htm</guid>
+      <pubDate>Sat, 05 Dec 2026 18:44:25 +0800</pubDate>
       <category>CBA</category>
     </item>
     <item>
@@ -1585,14 +1593,6 @@
       <description>&lt;p&gt;据“辽宁男篮资讯”报道，辽宁对宁波的杯赛预计以全华班出战。库珀和克里斯虽参加了赛区踩场训练，但报道表示二人不会出场。&lt;/p&gt;&lt;p&gt;来源：直播吧（引述“辽宁男篮资讯”）。&lt;a href="https://news.zhibo8.com/nba/2026-11-18/6afd47d2abf70native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-11-18/6afd47d2abf70native.htm</guid>
       <pubDate>Wed, 18 Nov 2026 14:44:21 +0800</pubDate>
-      <category>CBA</category>
-    </item>
-    <item>
-      <title>北控对江西名单公布，王少杰、张帆在列</title>
-      <link>https://m.hupu.com/bbs/644032107</link>
-      <description>&lt;p&gt;俱乐部杯北控对江西的大名单公布，朱松玮、王少杰和张帆进入北控名单。江西方面，布里斯科、段立谦和左朕年在列。&lt;/p&gt;&lt;p&gt;来源：虎扑（引自 CBA 官网）。&lt;a href="https://m.hupu.com/bbs/644032107"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644032107</guid>
-      <pubDate>Wed, 18 Nov 2026 14:39:00 +0800</pubDate>
       <category>CBA</category>
     </item>
   </channel>

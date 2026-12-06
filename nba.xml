@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Sun, 06 Dec 2026 06:46:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:47:24 GMT</lastBuildDate>
     <item>
       <title>据报道：伦纳德获准对抗合练，有望12月回归</title>
       <link>https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals</link>
@@ -126,6 +126,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：凯尔特人和马刺本季各有42个客场</title>
+      <link>https://news.zhibo8.com/nba/2026-12-06/6b1503dfb0e89native.htm</link>
+      <description>&lt;p&gt;NBA杯半决赛及补赛安排确定后，凯尔特人与马刺本赛季常规赛均为40个主场、42个客场。老鹰与独行侠则均为42个主场、40个客场，四队总场次均为82场。&lt;/p&gt;&lt;p&gt;来源：直播吧；ESPN球队完整赛程；&lt;a href="https://news.zhibo8.com/nba/2026-12-06/6b1503dfb0e89native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-06/6b1503dfb0e89native.htm</guid>
+      <pubDate>Sun, 06 Dec 2026 14:49:19 +0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>据报道：独行侠北京时间12月11日9时主场对开拓者</title>
@@ -1581,14 +1589,6 @@
       <description>&lt;p&gt;科尔赛后表示，库里计划周末参加一场低强度及一场高强度的队内对抗训练。是否在美国当地12月7日对鹈鹕复出，仍将根据恢复情况决定。&lt;/p&gt;&lt;p&gt;来源：直播吧（科尔赛后采访）；&lt;a href="https://news.zhibo8.com/nba/2026-12-02/6b0fb330add05native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-02/6b0fb330add05native.htm</guid>
       <pubDate>Wed, 02 Dec 2026 14:04:33 +0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>爵士114比110逆转勇士，贝利26分终结对手主场九连胜</title>
-      <link>https://www.espn.com/nba/recap?gameId=401910075</link>
-      <description>&lt;p&gt;爵士在最多落后21分的情况下完成逆转，贝利得到赛季新高26分，彼得森贡献19分。伦德博格为勇士拿到22分8篮板，球队主场九连胜结束。&lt;/p&gt;&lt;p&gt;来源：ESPN／美联社；&lt;a href="https://www.espn.com/nba/recap?gameId=401910075"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.espn.com/nba/recap?gameId=401910075</guid>
-      <pubDate>Wed, 02 Dec 2026 06:02:34 +0000</pubDate>
       <category>NBA</category>
     </item>
   </channel>

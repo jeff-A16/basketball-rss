@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Mon, 07 Dec 2026 02:51:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:52:34 GMT</lastBuildDate>
     <item>
       <title>据报道：伦纳德获准对抗合练，有望12月回归</title>
       <link>https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals</link>
@@ -126,6 +126,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>约基奇30分三双，掘金115比102送国王六连败</title>
+      <link>https://www.espn.com/nba/recap/_/gameId/401937102</link>
+      <guid isPermaLink="true">https://www.espn.com/nba/recap/_/gameId/401937102</guid>
+      <category>NBA</category>
+      <pubDate>Mon, 07 Dec 2026 04:41:31 +0000</pubDate>
+      <description>&lt;p&gt;约基奇贡献30分13篮板10助攻，拿到本赛季第六次三双，帮助掘金主场115比102击败国王。亨特为国王得到26分10篮板，球队遭遇六连败。据美联社报道，穆雷拿下15分后在末节因左脚踝受伤离场。&lt;/p&gt;&lt;p&gt;来源：美联社（ESPN刊载，NBA官方数据核实）；&lt;a href="https://www.espn.com/nba/recap/_/gameId/401937102"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>库明加关键扣篮，森林狼105比104险胜快船</title>
@@ -1581,14 +1589,6 @@
       <description>&lt;p&gt;活塞确认保罗·里德可以出战美国当地12月2日对灰熊的比赛。他此前因右手腕扭伤缺席一场。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/paul-reed-news-available-wednesday-542115"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_45PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/paul-reed-news-available-wednesday-542115</guid>
       <pubDate>Wed, 02 Dec 2026 15:17:47 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>兰代尔获准出战步行者，此前连续缺席七场</title>
-      <link>https://www.rotowire.com/basketball/headlines/jock-landale-news-available-to-suit-up-wednesday-542114</link>
-      <description>&lt;p&gt;老鹰确认兰代尔可以出战美国当地12月2日对步行者的比赛。他此前因右脚大拇趾扭伤连续缺席七场。&lt;/p&gt;&lt;p&gt;来源：RotoWire；老鹰官方伤病消息；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/jock-landale-news-available-to-suit-up-wednesday-542114"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/ATLHawks/status/2128265011953054009"&gt;老鹰官方消息&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_45PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jock-landale-news-available-to-suit-up-wednesday-542114</guid>
-      <pubDate>Wed, 02 Dec 2026 15:14:08 -0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

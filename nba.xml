@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Mon, 07 Dec 2026 04:52:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:51:36 GMT</lastBuildDate>
     <item>
       <title>据报道：伦纳德获准对抗合练，有望12月回归</title>
       <link>https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals</link>
@@ -126,6 +126,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：贾马尔·穆雷脚踝伤后每日观察</title>
+      <link>https://news.zhibo8.com/nba/2026-12-07/6b16547687023native.htm</link>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-07/6b16547687023native.htm</guid>
+      <category>NBA</category>
+      <pubDate>Mon, 07 Dec 2026 14:40:59 +0800</pubDate>
+      <description>&lt;p&gt;据HoopsHype记者Michael Scotto报道，贾马尔·穆雷脚踝受伤后的最新状态为每日观察。他此前在掘金对国王一役中受伤离场。&lt;/p&gt;&lt;p&gt;来源：HoopsHype记者Michael Scotto（直播吧转述）；&lt;a href="https://news.zhibo8.com/nba/2026-12-07/6b16547687023native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/MikeAScotto/status/2129827455967842374"&gt;原始报道&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>约基奇30分三双，掘金115比102送国王六连败</title>
@@ -1581,14 +1589,6 @@
       <description>&lt;p&gt;活塞确认赫尔特可以出战美国当地12月2日对灰熊的比赛。他此前因左小腿挫伤缺席一场，赛前状态为出战成疑。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/kevin-huerter-news-available-wednesday-542116"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_45PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/kevin-huerter-news-available-wednesday-542116</guid>
       <pubDate>Wed, 02 Dec 2026 15:18:03 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>保罗·里德获准出战灰熊，重返活塞阵容</title>
-      <link>https://www.rotowire.com/basketball/headlines/paul-reed-news-available-wednesday-542115</link>
-      <description>&lt;p&gt;活塞确认保罗·里德可以出战美国当地12月2日对灰熊的比赛。他此前因右手腕扭伤缺席一场。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/paul-reed-news-available-wednesday-542115"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_45PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/paul-reed-news-available-wednesday-542115</guid>
-      <pubDate>Wed, 02 Dec 2026 15:17:47 -0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

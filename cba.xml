@@ -7,7 +7,14 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/cba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Tue, 08 Dec 2026 02:53:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:50:52 GMT</lastBuildDate>
+    <item>
+      <title>CBA第10轮综述：9支主队取胜，姜伟泽迎三分里程碑</title>
+      <link>https://www.cbaleague.com/#/news/detail/04eee30bbc</link>
+      <guid isPermaLink="true">https://www.cbaleague.com/#/news/detail/04eee30bbc</guid>
+      <category>CBA</category>
+      <description>&lt;p&gt;CBA官方第10轮综述显示，本轮10场比赛中有9场由主队获胜，仅浙江稠州金租在客场取胜。姜伟泽生涯三分命中数达到1005个，升至历史第14位；吴前生涯抢断达到775次，追平王博并列历史第17位。&lt;/p&gt;&lt;p&gt;来源：CBA官网（中篮联）；&lt;a href="https://www.cbaleague.com/#/news/detail/04eee30bbc"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>广厦取消恩诺科注册，登记外援剩威尔斯和塔克</title>
       <link>https://www.cbaleague.com/#/news-register/detail/0318194ae6</link>
@@ -1575,14 +1582,6 @@
       <description>&lt;p&gt;据球圈赵探长报道，中国男篮一行已从北京大兴机场启程前往西亚。球队将备战本月世界杯预选赛窗口期对沙特、黎巴嫩的比赛。&lt;/p&gt;&lt;p&gt;来源：直播吧（球圈赵探长报道）。&lt;a href="https://news.zhibo8.com/nba/2026-11-20/6b0039dda2f6enative.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-11-20/6b0039dda2f6enative.htm</guid>
       <pubDate>Fri, 20 Nov 2026 20:23:14 +0800</pubDate>
-      <category>CBA</category>
-    </item>
-    <item>
-      <title>北京对广厦出场名单公布，巴里·布朗未在列</title>
-      <link>https://bbs.hupu.com/644086332.html</link>
-      <description>&lt;p&gt;CBA俱乐部杯北京对广厦的出场名单公布，北京外援沃特斯三世在列，巴里·布朗未进入本场名单。广厦方面，朱俊龙、威尔斯及塔克入选。&lt;/p&gt;&lt;p&gt;来源：CBA官网（虎扑刊载出场名单）。&lt;a href="https://bbs.hupu.com/644086332.html"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://bbs.hupu.com/644086332.html</guid>
-      <pubDate>Fri, 20 Nov 2026 18:35:16 +0800</pubDate>
       <category>CBA</category>
     </item>
   </channel>

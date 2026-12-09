@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Tue, 08 Dec 2026 22:52:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:46:44 GMT</lastBuildDate>
     <item>
       <title>NBA裁判报告：勇士险胜鹈鹕最后两分钟无错漏判</title>
       <link>https://official.nba.com/l2m/L2MReport.html?gameId=0022601215</link>
@@ -191,6 +191,22 @@
       <description>&lt;p&gt;据RotoWire报道，奇才在美国当地12月8日与约翰·乌科马杜签下双向合同。&lt;/p&gt;&lt;p&gt;来源：RotoWire；&lt;a href="https://www.rotowire.com/basketball/headlines/john-ukomadu-news-signs-two-way-deal-542798"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>据报道：马尔卡宁恢复部分训练，复出时间未定</title>
+      <link>https://www.rotowire.com/basketball/headlines/lauri-markkanen-injury-limited-practice-participant-542797</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/lauri-markkanen-injury-limited-practice-participant-542797</guid>
+      <description>&lt;p&gt;据RotoWire转述KSL记者Ben Anderson的消息，马尔卡宁在手部伤势恢复过程中已参加部分球队训练。爵士尚未公布复出时间。&lt;/p&gt;&lt;p&gt;来源：RotoWire（转述KSL记者Ben Anderson）；&lt;a href="https://www.rotowire.com/basketball/headlines/lauri-markkanen-injury-limited-practice-participant-542797"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 11:12:14 -0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>据报道：贾伦·杰克逊恢复部分训练</title>
+      <link>https://www.rotowire.com/basketball/headlines/jaren-jackson-injury-practicing-in-limited-fashion-542796</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jaren-jackson-injury-practicing-in-limited-fashion-542796</guid>
+      <description>&lt;p&gt;据RotoWire转述KSL记者Ben Anderson的消息，贾伦·杰克逊已恢复参加部分训练，膝伤康复取得进展。他尚未获准完整合练。&lt;/p&gt;&lt;p&gt;来源：RotoWire（转述KSL记者Ben Anderson）；&lt;a href="https://www.rotowire.com/basketball/headlines/jaren-jackson-injury-practicing-in-limited-fashion-542796"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 11:08:50 -0800</pubDate>
+      <category>NBA</category>
+    </item>
+    <item>
       <title>莫布里称已恢复完整训练，复出日期仍未确定</title>
       <link>https://news.zhibo8.com/nba/2026-12-09/6b185047bf856native.htm</link>
       <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-09/6b185047bf856native.htm</guid>
@@ -229,6 +245,14 @@
       <pubDate>Tue, 08 Dec 2026 09:45:24 -0800</pubDate>
       <category>NBA</category>
       <description>&lt;p&gt;据RotoWire报道，杰伦·布朗参加了周二的部分训练，并进行了半场实战。纳斯表示，布朗仍需完成全场对抗训练后才能获准复出。&lt;/p&gt;&lt;p&gt;来源：RotoWire（USA Today记者Ky Carlin）；直播吧刊载纳斯采访；&lt;a href="https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-participates-in-tuesdays-practice-542789"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://news.zhibo8.com/nba/2026-12-09/6b18417e9582enative.htm"&gt;纳斯采访报道&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NBA.com杯赛MVP榜：文班居首，塔图姆升至第二</title>
+      <link>https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-8-2026</link>
+      <guid isPermaLink="true">https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-8-2026</guid>
+      <description>&lt;p&gt;NBA.com在半决赛前更新杯赛MVP观察榜，文班亚马继续位列第一，塔图姆由第五升至第二，杰伦·约翰逊排名第三。&lt;/p&gt;&lt;p&gt;来源：NBA.com（Shaun Powell专栏）；&lt;a href="https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-8-2026"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:55:19 +0000</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>据报道：凯尔特人召回新秀克里斯·塞纳克</title>
@@ -1565,30 +1589,6 @@
       <guid isPermaLink="true">https://www.nba.com/news/klay-thompson-passes-ray-allen-3-pointers-made</guid>
       <category>NBA</category>
       <pubDate>Fri, 04 Dec 2026 02:37:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>哈登生涯助攻达到9000次，成为历史第11人</title>
-      <link>https://news.zhibo8.com/nba/2026-12-04/6b1224786a043native.htm</link>
-      <description>&lt;p&gt;骑士对公牛比赛中，哈登在第三节初送出本场第8次助攻，生涯常规赛助攻达到9000次。他成为NBA历史第11位达成这一里程碑的球员。&lt;/p&gt;&lt;p&gt;来源：直播吧；ESPN实时技术统计交叉核实；&lt;a href="https://news.zhibo8.com/nba/2026-12-04/6b1224786a043native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-04/6b1224786a043native.htm</guid>
-      <category>NBA</category>
-      <pubDate>Fri, 04 Dec 2026 10:27:05 +0800</pubDate>
-    </item>
-    <item>
-      <title>据报道：拉松右踝扭伤，退出对奇才比赛</title>
-      <link>https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-wont-return-thursday-542317</link>
-      <description>&lt;p&gt;据RotoWire转述《迈阿密先驱报》记者Anthony Chiang的消息，热火后卫佩莱·拉松在对奇才比赛第三节初扭伤右脚踝，本场不会再出战。&lt;/p&gt;&lt;p&gt;来源：RotoWire（转述Anthony Chiang）；&lt;a href="https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-wont-return-thursday-542317"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-wont-return-thursday-542317</guid>
-      <category>NBA</category>
-      <pubDate>Thu, 03 Dec 2026 18:15:46 -0800</pubDate>
-    </item>
-    <item>
-      <title>NBA撤销布鲁克斯对国王比赛的一次技术犯规</title>
-      <link>https://news.zhibo8.com/nba/2026-12-04/6b12118132311native.htm</link>
-      <description>&lt;p&gt;NBA官方宣布，经联盟办公室复核，太阳球员狄龙·布鲁克斯在对国王比赛第四节领到的技术犯规已被撤销。他本赛季累计技术犯规数相应回到7次。&lt;/p&gt;&lt;p&gt;来源：NBA官方（直播吧转述）；&lt;a href="https://news.zhibo8.com/nba/2026-12-04/6b12118132311native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/NBAOfficial/status/2128630457264971868"&gt;NBA官方消息链接&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-04/6b12118132311native.htm</guid>
-      <category>NBA</category>
-      <pubDate>Fri, 04 Dec 2026 09:09:32 +0800</pubDate>
     </item>
   </channel>
 </rss>

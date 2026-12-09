@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Wed, 09 Dec 2026 02:52:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:45:09 GMT</lastBuildDate>
     <item>
       <title>NBA裁判报告：勇士险胜鹈鹕最后两分钟无错漏判</title>
       <link>https://official.nba.com/l2m/L2MReport.html?gameId=0022601215</link>
@@ -133,6 +133,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>哈珀右踝受伤，退出NBA杯半决赛</title>
+      <link>https://www.nba.com/news/spurs-dylan-harper-exits-nba-cup-ankle-injury</link>
+      <guid isPermaLink="true">https://www.nba.com/news/spurs-dylan-harper-exits-nba-cup-ankle-injury</guid>
+      <description>&lt;p&gt;NBA.com消息，马刺确认迪伦·哈珀在对灰熊的NBA杯半决赛中右踝受伤，本场不会回归。据ESPN报道，他的X光检查结果为阴性。&lt;/p&gt;&lt;p&gt;来源：NBA.com；ESPN（Michael C. Wright）；&lt;a href="https://www.nba.com/news/spurs-dylan-harper-exits-nba-cup-ankle-injury"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://www.espn.com/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury"&gt;ESPN伤情报道&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 04:08:38 +0000</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>塔图姆33分10篮板，凯尔特人111比97晋级NBA杯决赛</title>
@@ -1581,14 +1589,6 @@
       <guid isPermaLink="true">https://www.espn.com/nba/recap/_/gameId/401910087</guid>
       <category>NBA</category>
       <pubDate>Fri, 04 Dec 2026 03:54:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>热火125比121逆转奇才，字母哥29分13篮板</title>
-      <link>https://www.espn.com/nba/recap/_/gameId/401910086</link>
-      <description>&lt;p&gt;热火以125比121战胜奇才，完成最多16分落后的逆转。字母哥得到29分13篮板，阿德巴约贡献23分13篮板9助攻；奇才新秀迪班萨拿下25分14篮板。&lt;/p&gt;&lt;p&gt;来源：美联社（ESPN刊载）；&lt;a href="https://www.espn.com/nba/recap/_/gameId/401910086"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.espn.com/nba/recap/_/gameId/401910086</guid>
-      <category>NBA</category>
-      <pubDate>Fri, 04 Dec 2026 03:11:32 +0000</pubDate>
     </item>
   </channel>
 </rss>

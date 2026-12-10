@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Thu, 10 Dec 2026 04:52:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:51:53 GMT</lastBuildDate>
     <item>
       <title>NBA裁判报告：勇士险胜鹈鹕最后两分钟无错漏判</title>
       <link>https://official.nba.com/l2m/L2MReport.html?gameId=0022601215</link>
@@ -133,6 +133,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：消息人士否认里德向黄蜂申请交易</title>
+      <link>https://news.zhibo8.com/nba/2026-12-10/6b1a2e0770870native.htm</link>
+      <description>&lt;p&gt;据ClutchPoints记者Brett Siegel援引多位联盟消息人士的报道，纳兹·里德没有向黄蜂提出交易申请。&lt;/p&gt;&lt;p&gt;来源：直播吧（Brett Siegel报道）；&lt;a href="https://news.zhibo8.com/nba/2026-12-10/6b1a2e0770870native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/BrettSiegelNBA/status/2130885725910687942"&gt;记者原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-10/6b1a2e0770870native.htm</guid>
+      <pubDate>Thu, 10 Dec 2026 12:48:12 +0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>据报道：NBA欧洲联赛与EuroLeague合并谈判陷入停滞</title>
@@ -1580,14 +1588,6 @@
       <description>&lt;p&gt;据RotoWire报道，唐斯已不在尼克斯最新伤病名单中，可以出战美国当地12月6日对奇才的比赛。他此前因跟腱不适缺席对雄鹿一战。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/karl-anthony-towns-news-off-injury-report-for-sunday-542459"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/karl-anthony-towns-news-off-injury-report-for-sunday-542459</guid>
       <pubDate>Sat, 05 Dec 2026 14:11:13 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>据报道：鲍尔恢复部分训练，仍将缺席对快船比赛</title>
-      <link>https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-ruled-out-for-sunday-542458</link>
-      <description>&lt;p&gt;据RotoWire转述森林狼电台记者Alan Horton的消息，拉梅洛·鲍尔于12月5日参加了部分训练，但仍因左踝扭伤无法出战美国当地12月6日对快船的比赛。他将连续第5场缺阵。&lt;/p&gt;&lt;p&gt;来源：RotoWire（转述Alan Horton）；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-ruled-out-for-sunday-542458"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-ruled-out-for-sunday-542458</guid>
-      <pubDate>Sat, 05 Dec 2026 14:10:34 -0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

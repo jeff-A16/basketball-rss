@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Thu, 10 Dec 2026 08:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:56:11 GMT</lastBuildDate>
     <item>
       <title>NBA裁判报告：勇士险胜鹈鹕最后两分钟无错漏判</title>
       <link>https://official.nba.com/l2m/L2MReport.html?gameId=0022601215</link>
@@ -133,6 +133,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>科尔：库里复出首战后身体反应良好</title>
+      <link>https://news.zhibo8.com/nba/2026-12-10/6b1a65eba7072native.htm</link>
+      <description>&lt;p&gt;据直播吧报道，科尔在《Willard and Dibs》节目中表示，库里打完复出首战后身体反应很好，目前感觉良好。他还提到，勇士已完成一次球队训练，准备迎战掘金。&lt;/p&gt;&lt;p&gt;来源：科尔节目采访（直播吧转述）；&lt;a href="https://news.zhibo8.com/nba/2026-12-10/6b1a65eba7072native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-10/6b1a65eba7072native.htm</guid>
+      <pubDate>Thu, 10 Dec 2026 16:50:48 +0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>据报道：消息人士否认里德向黄蜂申请交易</title>
@@ -1580,14 +1588,6 @@
       <description>&lt;p&gt;据RotoWire报道，戈贝尔已不在森林狼最新伤病名单中，可以出战美国当地12月6日对快船的比赛。他此前因右脚不适缺席12月2日双方的交锋。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/rudy-gobert-news-not-listed-on-injury-report-542462"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/rudy-gobert-news-not-listed-on-injury-report-542462</guid>
       <pubDate>Sat, 05 Dec 2026 14:19:33 -0800</pubDate>
-      <category>NBA</category>
-    </item>
-    <item>
-      <title>据报道：德拉蒙德移出伤病名单，可出战奇才</title>
-      <link>https://www.rotowire.com/basketball/headlines/andre-drummond-news-cleared-to-play-542460</link>
-      <description>&lt;p&gt;据RotoWire报道，德拉蒙德已从尼克斯伤病名单中移除，可以参加美国当地12月6日对奇才的比赛。他此前因脑震荡连续缺席4场，并于12月5日恢复球队训练。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/andre-drummond-news-cleared-to-play-542460"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/andre-drummond-news-cleared-to-play-542460</guid>
-      <pubDate>Sat, 05 Dec 2026 14:12:40 -0800</pubDate>
       <category>NBA</category>
     </item>
   </channel>

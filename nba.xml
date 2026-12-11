@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 10:52:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:56:13 GMT</lastBuildDate>
     <item>
       <title>肯尼迪解释湖人关键发球判罚：现场未见努尔基奇触球</title>
       <description>&lt;p&gt;NBA公布的赛后裁判采访中，主裁肯尼迪表示，比赛还剩约7秒时，裁判在现场未看到努尔基奇接触塞布尔准备发出的界外球。他解释，若在球发出前触球，按规则属于延误比赛违例。&lt;/p&gt;&lt;p&gt;来源：NBA官方赛后裁判采访；&lt;a href="https://official.nba.com/pool-report-from-tonights-utah-at-los-angeles-lakers-game-2/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
@@ -147,6 +147,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据ESPN报道：雄鹿尚未向希罗提供续约报价</title>
+      <description>&lt;p&gt;据ESPN记者Brian Windhorst报道，雄鹿尚未向希罗提供续约报价，但他仍可能与球队达成长期合同。希罗现有合同将在本赛季结束后到期。&lt;/p&gt;&lt;p&gt;来源：ESPN（Brian Windhorst、Tim MacMahon）；&lt;a href="https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <link>https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis</link>
+      <guid isPermaLink="true">https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis</guid>
+      <pubDate>Fri, 11 Dec 2026 12:35:00 +0000</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>据报道：奥米尔伤后复出，对热火得到8分9篮板</title>
@@ -1579,14 +1587,6 @@
       <pubDate>Mon, 07 Dec 2026 06:59:16 -0800</pubDate>
       <category>NBA</category>
       <description>&lt;p&gt;勇士后卫加里·佩顿二世因左膝积液和肿胀，确定缺席美国当地12月7日对鹈鹕的比赛。NBA官方伤病报告将其列为缺阵。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/gary-payton-injury-wont-play-monday-542605"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_11_30AM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>乔丹捐赠2,000万美元，启动退役球员援助项目</title>
-      <link>https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist</link>
-      <guid isPermaLink="true">https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist</guid>
-      <pubDate>Mon, 07 Dec 2026 14:01:31 +0000</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;NBA与球员工会联合宣布，乔丹向NBA球员传承基金捐赠2,000万美元，启动“乔丹助攻”项目。该项目将扩展退役NBA及ABA球员的健康筛查、心理支持、职业转型和经济援助资源。&lt;/p&gt;&lt;p&gt;来源：NBA／NBPA联合公告（NBA.com）；&lt;a href="https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

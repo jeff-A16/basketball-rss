@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 20:54:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:45:14 GMT</lastBuildDate>
     <item>
       <title>肯尼迪解释湖人关键发球判罚：现场未见努尔基奇触球</title>
       <description>&lt;p&gt;NBA公布的赛后裁判采访中，主裁肯尼迪表示，比赛还剩约7秒时，裁判在现场未看到努尔基奇接触塞布尔准备发出的界外球。他解释，若在球发出前触球，按规则属于延误比赛违例。&lt;/p&gt;&lt;p&gt;来源：NBA官方赛后裁判采访；&lt;a href="https://official.nba.com/pool-report-from-tonights-utah-at-los-angeles-lakers-game-2/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
@@ -147,6 +147,70 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>迪恩·韦德继续缺席76人对魔术比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/dean-wade-injury-ruled-out-for-saturday-543175</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/dean-wade-injury-ruled-out-for-saturday-543175</guid>
+      <pubDate>Fri, 11 Dec 2026 14:13:56 -0800</pubDate>
+      <description>&lt;p&gt;76人将迪恩·韦德列为美国当地12月12日对魔术缺阵，原因为左腿筋伤病管理及生病。他此前已恢复场上训练，但本场仍未获准出赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告。&lt;a href="https://www.rotowire.com/basketball/headlines/dean-wade-injury-ruled-out-for-saturday-543175"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>杰伦·布朗继续缺席76人对魔术比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-ruled-out-for-saturday-543174</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-ruled-out-for-saturday-543174</guid>
+      <pubDate>Fri, 11 Dec 2026 14:06:37 -0800</pubDate>
+      <description>&lt;p&gt;76人将杰伦·布朗列为美国当地12月12日对魔术缺阵，原因为左腿筋伤病管理。他近期已增加训练量，但正式比赛复出时间仍未确定。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告。&lt;a href="https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-ruled-out-for-saturday-543174"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>麦克布莱德腹股沟伤势未愈，缺席对热火比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/miles-mcbride-injury-wont-play-saturday-543173</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/miles-mcbride-injury-wont-play-saturday-543173</guid>
+      <pubDate>Fri, 11 Dec 2026 13:58:22 -0800</pubDate>
+      <description>&lt;p&gt;NBA伤病报告确认，麦克布莱德缺席美国当地12月12日对热火的比赛。报告列出的原因为左侧运动性耻骨痛（Athletic Pubalgia）。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告。&lt;a href="https://www.rotowire.com/basketball/headlines/miles-mcbride-injury-wont-play-saturday-543173"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>克拉克森右足底筋膜炎，缺席对热火比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-ruled-out-for-saturday-543172</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-ruled-out-for-saturday-543172</guid>
+      <pubDate>Fri, 11 Dec 2026 13:56:05 -0800</pubDate>
+      <description>&lt;p&gt;尼克斯将乔丹·克拉克森列为美国当地12月12日对热火缺阵。NBA伤病报告列出的原因为右足底筋膜炎，球队尚未确定他的复出时间。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告。&lt;a href="https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-ruled-out-for-saturday-543172"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>拉松左踝扭伤，对尼克斯出战可能性较低</title>
+      <link>https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-doubtful-for-saturday-543171</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-doubtful-for-saturday-543171</guid>
+      <pubDate>Fri, 11 Dec 2026 13:52:59 -0800</pubDate>
+      <description>&lt;p&gt;热火将佩勒·拉松列为美国当地12月12日对尼克斯出战可能性较低（Doubtful）。本次NBA伤病报告注明的伤因为左脚踝扭伤。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告。&lt;a href="https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-doubtful-for-saturday-543171"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>阿努诺比右腿筋拉伤，对热火出战成疑</title>
+      <link>https://www.rotowire.com/basketball/headlines/og-anunoby-injury-questionable-for-saturday-543170</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/og-anunoby-injury-questionable-for-saturday-543170</guid>
+      <pubDate>Fri, 11 Dec 2026 13:49:34 -0800</pubDate>
+      <description>&lt;p&gt;尼克斯将阿努诺比列为美国当地12月12日对热火出战成疑，原因为右腿筋拉伤。他希望结束连续两场缺阵，但是否复出仍待确认。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告。&lt;a href="https://www.rotowire.com/basketball/headlines/og-anunoby-injury-questionable-for-saturday-543170"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>特伦特左内收肌酸痛，对灰熊出战存疑</title>
+      <link>https://www.rotowire.com/basketball/headlines/gary-trent-injury-questionable-for-saturday-543169</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/gary-trent-injury-questionable-for-saturday-543169</guid>
+      <pubDate>Fri, 11 Dec 2026 13:38:21 -0800</pubDate>
+      <description>&lt;p&gt;雄鹿将加里·特伦特列为美国当地12月12日客战灰熊出战成疑，原因为左侧内收肌酸痛。他此前已因内收肌问题缺席对猛龙的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告。&lt;a href="https://www.rotowire.com/basketball/headlines/gary-trent-injury-questionable-for-saturday-543169"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>库兹马右内收肌酸痛，缺席对灰熊比赛</title>
+      <link>https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-wont-play-saturday-543168</link>
+      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-wont-play-saturday-543168</guid>
+      <pubDate>Fri, 11 Dec 2026 13:36:53 -0800</pubDate>
+      <description>&lt;p&gt;雄鹿将凯尔·库兹马列为美国当地12月12日客战灰熊缺阵，原因为右侧内收肌酸痛。球队尚未给出确定的复出时间。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告。&lt;a href="https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-wont-play-saturday-543168"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
     </item>
     <item>
       <title>据报道：杜伦获准恢复场上活动，状态逐日观察</title>
@@ -1523,70 +1587,6 @@
       <pubDate>Mon, 07 Dec 2026 14:36:16 -0800</pubDate>
       <category>NBA</category>
       <description>&lt;p&gt;热火将字母哥对步行者的状态由出战成疑下调为出战可能性较低，伤病原因为左脚趾酸痛。该场比赛于美国当地12月7日进行。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-injury-downgraded-to-doubtful-monday-542690"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NBA第7周最佳球员：西部申京、东部小瓦格纳</title>
-      <link>https://orlandomagic.com/news/orlando-magic-franz-wagner-named-nba-eastern-conference-player-of-the-week-20261207</link>
-      <guid isPermaLink="true">https://orlandomagic.com/news/orlando-magic-franz-wagner-named-nba-eastern-conference-player-of-the-week-20261207</guid>
-      <pubDate>Mon, 07 Dec 2026 20:38:00 +0000</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;申京与小瓦格纳分别获NBA第7周西部、东部最佳球员，统计周期截至12月6日。申京该周场均27分8.3篮板8助攻，带领火箭3胜0负；小瓦格纳场均31.5分9.5篮板6.5助攻，帮助魔术客场两战全胜。&lt;/p&gt;&lt;p&gt;来源：魔术、火箭官方公告；&lt;a href="https://orlandomagic.com/news/orlando-magic-franz-wagner-named-nba-eastern-conference-player-of-the-week-20261207"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://rockets.com/news/rockets-alperen-sengun-named-western-conference-player-of-the-week-2"&gt;火箭官方公告&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>据报道：多兰已在白宫赠送尼克斯冠军戒指</title>
-      <link>https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump</link>
-      <guid isPermaLink="true">https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump</guid>
-      <pubDate>Mon, 07 Dec 2026 20:32:35 +0000</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;据ESPN报道，尼克斯老板詹姆斯·多兰已于美国当地12月7日在白宫向特朗普赠送2026年总冠军戒指和特别版总决赛球衣。尼克斯发言人表示，礼物代表球队赠送。&lt;/p&gt;&lt;p&gt;来源：ESPN（援引尼克斯发言人）；&lt;a href="https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>国王官宣裁掉普拉姆利</title>
-      <link>https://kings.com/news/kings-waive-mason-plumlee</link>
-      <guid isPermaLink="true">https://kings.com/news/kings-waive-mason-plumlee</guid>
-      <pubDate>Mon, 07 Dec 2026 20:30:23 +0000</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;国王宣布裁掉中锋梅森·普拉姆利。球队表示，调整后的名单人数为17人。&lt;/p&gt;&lt;p&gt;来源：萨克拉门托国王官方公告；&lt;a href="https://kings.com/news/kings-waive-mason-plumlee"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>据报道：迪文岑佐等四人从爱荷华返回森林狼</title>
-      <link>https://www.rotowire.com/basketball/headlines/donte-divincenzo-injury-finishes-g-league-practice-542687</link>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/donte-divincenzo-injury-finishes-g-league-practice-542687</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:49 -0800</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;据RotoWire报道，迪文岑佐、杰伦·克拉克、约翰尼·布鲁姆和罗科·齐卡尔斯基已从爱荷华狼队返回森林狼。迪文岑佐仍处于右跟腱撕裂后的康复阶段。&lt;/p&gt;&lt;p&gt;来源：RotoWire；&lt;a href="https://www.rotowire.com/basketball/headlines/donte-divincenzo-injury-finishes-g-league-practice-542687"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://www.rotowire.com/basketball/headlines/jaylen-clark-injury-recalled-monday-542684"&gt;克拉克调动报道&lt;/a&gt;；&lt;a href="https://www.rotowire.com/basketball/headlines/johni-broome-news-back-with-minnesota-542685"&gt;布鲁姆调动报道&lt;/a&gt;；&lt;a href="https://www.rotowire.com/basketball/headlines/rocco-zikarsky-news-returns-to-nba-542686"&gt;齐卡尔斯基调动报道&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>火箭将布鲁斯·桑顿下放至毒蛇队</title>
-      <link>https://news.zhibo8.com/nba/2026-12-08/6b16fcacc7232native.htm</link>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-08/6b16fcacc7232native.htm</guid>
-      <pubDate>Tue, 08 Dec 2026 02:38:58 +0800</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;火箭下属发展联盟毒蛇队宣布，火箭已将新秀布鲁斯·桑顿下放至球队。桑顿本赛季已为火箭出战13场比赛。&lt;/p&gt;&lt;p&gt;来源：里奥格兰德河谷毒蛇队公告（直播吧转述）；&lt;a href="https://news.zhibo8.com/nba/2026-12-08/6b16fcacc7232native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/RGVVipers/status/2129998520732238171"&gt;毒蛇队公告&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>德明获准出战公牛，背部僵硬后状态上调</title>
-      <link>https://www.rotowire.com/basketball/headlines/egor-demin-news-available-monday-542672</link>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/egor-demin-news-available-monday-542672</guid>
-      <pubDate>Mon, 07 Dec 2026 10:12:05 -0800</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;篮网后卫德明对公牛的状态由大概率出战升为可出战。NBA官方伤病报告列明其背部僵硬，但已获准参加美国当地12月7日的比赛。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/egor-demin-news-available-monday-542672"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>据报道：杰伦·布朗、迪恩·韦德未参加76人训练</title>
-      <link>https://news.zhibo8.com/nba/2026-12-08/6b16f3a106548native.htm</link>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-08/6b16f3a106548native.htm</guid>
-      <pubDate>Tue, 08 Dec 2026 02:00:46 +0800</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;据76人随队记者Kyle Neubeck报道，杰伦·布朗和迪恩·韦德均未参加美国当地12月7日的球队训练，韦德因病缺席。两人此前周末曾在球队训练馆训练。&lt;/p&gt;&lt;p&gt;来源：直播吧（转述76人随队记者Kyle Neubeck）；&lt;a href="https://news.zhibo8.com/nba/2026-12-08/6b16f3a106548native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://x.com/KyleNeubeck/status/2129997068244512974"&gt;记者原文&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>马特科维奇左跟腱酸痛，确定缺席对勇士比赛</title>
-      <link>https://www.rotowire.com/basketball/headlines/karlo-matkovic-injury-wont-play-monday-542662</link>
-      <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/karlo-matkovic-injury-wont-play-monday-542662</guid>
-      <pubDate>Mon, 07 Dec 2026 09:38:45 -0800</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;鹈鹕将马特科维奇对勇士的状态从大概率出战下调为缺阵，原因是左跟腱酸痛。该场比赛于美国当地12月7日进行。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告；&lt;a href="https://www.rotowire.com/basketball/headlines/karlo-matkovic-injury-wont-play-monday-542662"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

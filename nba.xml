@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 08:46:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:52:58 GMT</lastBuildDate>
     <item>
       <title>肯尼迪解释湖人关键发球判罚：现场未见努尔基奇触球</title>
       <description>&lt;p&gt;NBA公布的赛后裁判采访中，主裁肯尼迪表示，比赛还剩约7秒时，裁判在现场未看到努尔基奇接触塞布尔准备发出的界外球。他解释，若在球发出前触球，按规则属于延误比赛违例。&lt;/p&gt;&lt;p&gt;来源：NBA官方赛后裁判采访；&lt;a href="https://official.nba.com/pool-report-from-tonights-utah-at-los-angeles-lakers-game-2/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
@@ -147,6 +147,14 @@
       <guid isPermaLink="true">https://official.nba.com/nets-minott-fined/</guid>
       <category>NBA</category>
       <description>&lt;p&gt;NBA宣布，乔什·迈诺特因向观众席做出不雅手势，被罚款2.5万美元。事件发生在11月14日篮网对灰熊的比赛结束后。&lt;/p&gt;&lt;p&gt;来源：NBA官方。&lt;a href="https://official.nba.com/nets-minott-fined/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>据报道：奥米尔伤后复出，对热火得到8分9篮板</title>
+      <description>&lt;p&gt;骑士球员奥米尔伤后重返赛场，在对热火的比赛中出战17分钟，得到8分9个篮板1次助攻，其中包括5个前场篮板。&lt;/p&gt;&lt;p&gt;来源：直播吧；ESPN技术统计交叉核实；&lt;a href="https://news.zhibo8.com/nba/2026-12-11/6b1bb9397c254native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://www.espn.com/nba/boxscore/_/gameId/401937111"&gt;ESPN技术统计&lt;/a&gt;&lt;/p&gt;</description>
+      <link>https://news.zhibo8.com/nba/2026-12-11/6b1bb9397c254native.htm</link>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-11/6b1bb9397c254native.htm</guid>
+      <pubDate>Fri, 11 Dec 2026 16:53:51 +0800</pubDate>
+      <category>NBA</category>
     </item>
     <item>
       <title>火箭127比113胜快船夺七连胜，申京贡献三双</title>
@@ -1579,14 +1587,6 @@
       <pubDate>Mon, 07 Dec 2026 14:01:31 +0000</pubDate>
       <category>NBA</category>
       <description>&lt;p&gt;NBA与球员工会联合宣布，乔丹向NBA球员传承基金捐赠2,000万美元，启动“乔丹助攻”项目。该项目将扩展退役NBA及ABA球员的健康筛查、心理支持、职业转型和经济援助资源。&lt;/p&gt;&lt;p&gt;来源：NBA／NBPA联合公告（NBA.com）；&lt;a href="https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>据报道：东契奇与里夫斯同场每百回合得128.3分</title>
-      <link>https://www.espn.com/nba/story/_/id/50453060/los-angeles-lakers-austin-reaves-luka-doncic-nba</link>
-      <guid isPermaLink="true">https://www.espn.com/nba/story/_/id/50453060/los-angeles-lakers-austin-reaves-luka-doncic-nba</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;据ESPN专题报道，本赛季东契奇和里夫斯同时在场时，湖人每百回合得到128.3分，在共同出场至少250分钟的双人组合中居首。里夫斯表示，本赛季希望在防守和体能上进一步提升，雷迪克则肯定他兼顾持球与无球的能力。&lt;/p&gt;&lt;p&gt;来源：ESPN（Dave McMenamin）；&lt;a href="https://www.espn.com/nba/story/_/id/50453060/los-angeles-lakers-austin-reaves-luka-doncic-nba"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

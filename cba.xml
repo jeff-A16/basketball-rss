@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/cba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Sat, 12 Dec 2026 10:57:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:50:40 GMT</lastBuildDate>
     <item>
       <title>CBA公示：上海注册门萨，移除拉塞尔与麦基</title>
       <link>https://www.cbaleague.com/#/news-register/detail/5f837a28d4</link>
@@ -343,6 +343,14 @@
       <description>&lt;p&gt;据《中国体育报》报道，CBA俱乐部杯正酝酿优化赛制，后续可能调整小组赛比赛时段，以改善工作日下午场次上座率偏低的情况，让更多观众能在下班、放学后到场。报道未公布具体调整方案或实施日期。&lt;/p&gt;&lt;p&gt;来源：中国体育报（国家体育总局转载，记者黄江惟）；&lt;a href="https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30193762/content.html"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://news.zhibo8.com/nba/2026-11-26/6b07b7cfab215native.htm"&gt;直播吧转载&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30193762/content.html</guid>
       <category>CBA</category>
+    </item>
+    <item>
+      <title>赵睿复出半场拿14分，北京37比46落后天津</title>
+      <link>https://news.zhibo8.com/nba/2026-12-12/6b1d3f96d9640native.htm</link>
+      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-12/6b1d3f96d9640native.htm</guid>
+      <pubDate>Sat, 12 Dec 2026 20:38:44 +0800</pubDate>
+      <category>CBA</category>
+      <description>&lt;p&gt;赵睿在北京对天津的比赛中实际出场，上半场替补出战13分钟，得到14分4篮板1助攻。北京半场以37比46落后，报道时比赛尚未结束。&lt;/p&gt;&lt;p&gt;来源：直播吧；新浪体育半场数据交叉核实；&lt;a href="https://news.zhibo8.com/nba/2026-12-12/6b1d3f96d9640native.htm"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://cba.sports.sina.com.cn/cba/schedule/show/22608/"&gt;新浪体育比赛统计&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>北京对天津名单：赵睿在列，北京单外援迎战三外援</title>
@@ -1551,14 +1559,6 @@
       <description>&lt;p&gt;男篮世界杯亚洲区预选赛第二阶段，韩国队以74比52击败卡塔尔，战绩升至5胜4负。韩国队与此前不敌沙特的中国队同为5胜4负，均积14分。&lt;/p&gt;&lt;p&gt;来源：直播吧；&lt;a href="https://news.zhibo8.com/nba/2026-11-27/6b08702793812native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
       <category>CBA</category>
       <pubDate>Fri, 27 Nov 2026 01:55:53 +0800</pubDate>
-    </item>
-    <item>
-      <title>中国男篮80比82不敌沙特，廖三宁和胡明轩各得15分</title>
-      <link>https://news.bjd.com.cn/2026/11/26/12045167.shtml</link>
-      <guid isPermaLink="true">https://news.bjd.com.cn/2026/11/26/12045167.shtml</guid>
-      <description>&lt;p&gt;2027年男篮世界杯亚洲区预选赛第五窗口期，中国队在卡塔尔多哈以80比82负于沙特。廖三宁、胡明轩各得15分，胡金秋贡献14分7个篮板，中国队三分球30投5中。&lt;/p&gt;&lt;p&gt;来源：新华社（京报网转载）；&lt;a href="https://news.bjd.com.cn/2026/11/26/12045167.shtml"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://news.zhibo8.com/nba/2026-11-26/match2089421date2026vnative.htm"&gt;比赛数据补充：直播吧&lt;/a&gt;&lt;/p&gt;</description>
-      <category>CBA</category>
-      <pubDate>Thu, 26 Nov 2026 23:27:31 +0800</pubDate>
     </item>
   </channel>
 </rss>

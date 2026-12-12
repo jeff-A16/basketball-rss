@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Sat, 12 Dec 2026 04:53:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:47:54 GMT</lastBuildDate>
     <item>
       <title>NBA裁判报告：努尔基奇关键触球违例漏判，不利湖人</title>
       <link>https://official.nba.com/l2m/L2MReport.html?gameId=0022601224</link>
@@ -184,6 +184,14 @@
       <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-12/6b1cb3d3ac3aenative.htm</guid>
       <pubDate>Sat, 12 Dec 2026 10:40:28 +0800</pubDate>
       <description>&lt;p&gt;据直播吧转述马刺队比赛中的伤情通报，福克斯在NBA杯决赛中因右腿筋伤势退出，本场不会回归。报道没有披露伤势分级或后续复出时间。&lt;/p&gt;&lt;p&gt;来源：直播吧（转述马刺比赛中伤情通报）。&lt;a href="https://news.zhibo8.com/nba/2026-12-12/6b1cb3d3ac3aenative.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>萧华：NBA欧洲联赛仍拟下赛季开赛，盼明年一季度公布方案</title>
+      <link>https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe</link>
+      <guid isPermaLink="true">https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe</guid>
+      <pubDate>Sat, 12 Dec 2026 02:23:51 +0000</pubDate>
+      <description>&lt;p&gt;萧华表示，NBA筹办的欧洲联赛仍计划在下赛季（2027—28赛季）开赛，竞赛形式正与FIBA商议、尚未确定。联盟希望在2027年第一季度公布进一步方案，目前尚未与EuroLeague达成联合办赛协议。&lt;/p&gt;&lt;p&gt;来源：NBA.com（Jeff Zillgitt；萧华赛前采访）。&lt;a href="https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
       <category>NBA</category>
     </item>
     <item>
@@ -1577,14 +1585,6 @@
       <pubDate>Tue, 08 Dec 2026 04:18:56 +0000</pubDate>
       <category>NBA</category>
       <description>&lt;p&gt;猛龙117比111击败黄蜂，巴恩斯得到生涯新高54分，追平范弗里特保持的队史单场得分纪录。他还贡献7篮板7助攻；黄蜂的纳兹·里德得到24分14篮板。&lt;/p&gt;&lt;p&gt;来源：NBA.com（美联社）；ESPN终场统计；&lt;a href="https://www.nba.com/news/scottie-barnes-ties-raptors-record-with-career-high-54-points"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://www.espn.com/nba/boxscore/_/gameId/401937104"&gt;ESPN终场统计&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>科尔：霍福德因小腿问题缺席对鹈鹕比赛下半场</title>
-      <link>https://news.zhibo8.com/nba/2026-12-08/6b1783b6aba75native.htm</link>
-      <guid isPermaLink="true">https://news.zhibo8.com/nba/2026-12-08/6b1783b6aba75native.htm</guid>
-      <pubDate>Tue, 08 Dec 2026 12:14:03 +0800</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;据报道，科尔赛后表示，霍福德因小腿问题未出战对鹈鹕比赛的下半场。科尔转述，霍福德自称没有大碍。&lt;/p&gt;&lt;p&gt;来源：直播吧（科尔赛后采访）；&lt;a href="https://news.zhibo8.com/nba/2026-12-08/6b1783b6aba75native.htm"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -7,7 +7,7 @@
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/basketball-rss/main/nba.xml" rel="self" type="application/rss+xml" />
     <language>zh-CN</language>
     <ttl>120</ttl>
-    <lastBuildDate>Sat, 12 Dec 2026 06:47:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:46:54 GMT</lastBuildDate>
     <item>
       <title>NBA裁判报告：努尔基奇关键触球违例漏判，不利湖人</title>
       <link>https://official.nba.com/l2m/L2MReport.html?gameId=0022601224</link>
@@ -288,6 +288,14 @@
       <guid isPermaLink="true">https://www.rotowire.com/basketball/headlines/jerami-grant-news-cleared-from-injury-report-543177</guid>
       <pubDate>Fri, 11 Dec 2026 15:05:51 -0800</pubDate>
       <description>&lt;p&gt;据RotoWire报道，杰拉米·格兰特已从灰熊伤病名单中移除，具备美国当地12月12日对雄鹿的出场资格。球队尚未公布具体上场时间安排。&lt;/p&gt;&lt;p&gt;来源：RotoWire；NBA官方伤病报告。&lt;a href="https://www.rotowire.com/basketball/headlines/jerami-grant-news-cleared-from-injury-report-543177"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_45PM.pdf"&gt;NBA官方伤病报告&lt;/a&gt;&lt;/p&gt;</description>
+      <category>NBA</category>
+    </item>
+    <item>
+      <title>鹈鹕球馆续约遇阻，本森称不会出售球队</title>
+      <link>https://abc11.com/post/raleigh-seen-potential-landing-spot-should-nbas-pelicans-leave-new-orleans/20149017/</link>
+      <guid isPermaLink="true">https://abc11.com/post/raleigh-seen-potential-landing-spot-should-nbas-pelicans-leave-new-orleans/20149017/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:48:00 +0000</pubDate>
+      <description>&lt;p&gt;据ABC11报道，鹈鹕现有球馆租约将于2029年7月到期，续约谈判仍存在分歧。本森表示不会出售球队，但若无新协议，球队届时无法继续使用现球馆；NBA和球队均表示希望留在新奥尔良。&lt;/p&gt;&lt;p&gt;来源：ABC11（Michael Perchick；本森及NBA声明）。&lt;a href="https://abc11.com/post/raleigh-seen-potential-landing-spot-should-nbas-pelicans-leave-new-orleans/20149017/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
       <category>NBA</category>
     </item>
     <item>
@@ -1577,14 +1585,6 @@
       <pubDate>Tue, 08 Dec 2026 06:27:32 +0000</pubDate>
       <category>NBA</category>
       <description>&lt;p&gt;据报道，勇士对鹈鹕赛后，德雷蒙德·格林与普尔拥抱致意。格林随后谈及2022年的冲突，承认自己当时不成熟，并称普尔是受到伤害的一方，肯定了普尔回应交流的成熟态度。&lt;/p&gt;&lt;p&gt;来源：ESPN（记者Anthony Slater）；&lt;a href="https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>巴恩斯生涯新高54分追平队史纪录，猛龙117比111胜黄蜂</title>
-      <link>https://www.nba.com/news/scottie-barnes-ties-raptors-record-with-career-high-54-points</link>
-      <guid isPermaLink="true">https://www.nba.com/news/scottie-barnes-ties-raptors-record-with-career-high-54-points</guid>
-      <pubDate>Tue, 08 Dec 2026 04:18:56 +0000</pubDate>
-      <category>NBA</category>
-      <description>&lt;p&gt;猛龙117比111击败黄蜂，巴恩斯得到生涯新高54分，追平范弗里特保持的队史单场得分纪录。他还贡献7篮板7助攻；黄蜂的纳兹·里德得到24分14篮板。&lt;/p&gt;&lt;p&gt;来源：NBA.com（美联社）；ESPN终场统计；&lt;a href="https://www.nba.com/news/scottie-barnes-ties-raptors-record-with-career-high-54-points"&gt;阅读原文&lt;/a&gt;；&lt;a href="https://www.espn.com/nba/boxscore/_/gameId/401937104"&gt;ESPN终场统计&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
